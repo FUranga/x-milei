@@ -1,5 +1,600 @@
 [
   {
+    "id": "2127853912820691040",
+    "created_at": "Tue Dec 01 19:54:41 +0000 2026",
+    "full_text": "RT @OPRArgentina: El Presidente Javier Milei, junto al Canciller Pablo Quirno, recibió en Casa Rosada a las autoridades de la aerolínea isr…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127824585873592463",
+    "created_at": "Tue Dec 01 17:58:08 +0000 2026",
+    "full_text": "RT @PalaveccinoLu: \"Las cosas que están mal, están mal aunque las hagan todos. Y lo que está bien, se hace porque está bien\".  @JMilei http…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127824506890617283",
+    "created_at": "Tue Dec 01 17:57:50 +0000 2026",
+    "full_text": "RT @Daniel_Adler_: Totalmente de acuerdo con el Profe. Hoy las potencias del mundo nos miran y nos tratan de imitar. Gracias al liderazgo d…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127823575344390333",
+    "created_at": "Tue Dec 01 17:54:08 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷 | AHORA — OTRA ARGENTINA: MILEI PRESENTÓ UNA BITÁCORA CON TODAS LAS REFORMAS DE SU GOBIERNO\n\n@JMilei: \"Como recurr…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127822996509192349",
+    "created_at": "Tue Dec 01 17:51:50 +0000 2026",
+    "full_text": "RT @AndreaFreguia: Escuchando al gran Javetto @JMilei 🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷\nEl mejor Presidente de la Historia y Filósofo. https://t.co/sT6GlsdL…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127822316432162859",
+    "created_at": "Tue Dec 01 17:49:07 +0000 2026",
+    "full_text": "RT @gusty_natasha: \"Siempre la mejor versión de Milei está mañana, en vez de ayer\", sobre la campaña \"confiamos en los argentinos que van a…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127821528427352477",
+    "created_at": "Tue Dec 01 17:46:00 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷🇩🇪 | URGENTE — La líder derechista alemana, Alice Weidel, respaldó la reforma del Banco Central impulsada por el Go…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127821487591534987",
+    "created_at": "Tue Dec 01 17:45:50 +0000 2026",
+    "full_text": "RT @gaceta_es: Javier Milei celebra el resultado de las elecciones en España: «El maldito socialismo fue derrotado brutalmente. Mándenle sa…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127821365369581909",
+    "created_at": "Tue Dec 01 17:45:21 +0000 2026",
+    "full_text": "RT @MinEconomia_Ar: LLEGA LA SEGUNDA RONDA DE NEGOCIOS RIGI\n\nUn encuentro clave para fortalecer la integración productiva y el abastecimien…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127821357106823475",
+    "created_at": "Tue Dec 01 17:45:19 +0000 2026",
+    "full_text": "RT @Voceria_Ar: SE APROBÓ LA MAYOR INVERSIÓN PRIVADA DE LA HISTORIA DE ARGENTINA\n\nLa semana pasada les conté que el Proyecto Argentina LNG…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127821323061600437",
+    "created_at": "Tue Dec 01 17:45:11 +0000 2026",
+    "full_text": "RT @MinCapHum_Ar: Comunicado oficial.\n\n@JMilei https://t.co/mJF5ZGthWM",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127821307110691141",
+    "created_at": "Tue Dec 01 17:45:07 +0000 2026",
+    "full_text": "RT @agarra_pala: 🫂 EL PRESIDENTE MILEI SE EMOCIONÓ AL RECORDAR A SU MINISTRO GUILLERMO FERRARO Y LA GENTE ESTALLÓ EN APLAUSOS\n\n“UN RECORDAT…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127821080391729329",
+    "created_at": "Tue Dec 01 17:44:13 +0000 2026",
+    "full_text": "RT @SPettovelloOK: .@JMilei https://t.co/GMIfdhlWhF",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127821064512139444",
+    "created_at": "Tue Dec 01 17:44:09 +0000 2026",
+    "full_text": "RT @lilialemoine: Ya salió Nelson Castro a diagnosticarle una enfermedad mental?\n\nChicanas aparte, que orgullosa estoy de ser parte de este…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127820895565840459",
+    "created_at": "Tue Dec 01 17:43:29 +0000 2026",
+    "full_text": "RT @AdaLluch: Milei mocking Pedro Sánchez’s loss is the best thing you’ll see today. 😂 https://t.co/9ehEUdNcY5",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127820843270930744",
+    "created_at": "Tue Dec 01 17:43:16 +0000 2026",
+    "full_text": "RT @CerviPablo: 🇦🇷 LA MAYOR INVERSIÓN PRIVADA DE LA HISTORIA ARGENTINA\n\nComo destacó el presidente @JMilei, dos reformas fueron fundamental…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127820820311425301",
+    "created_at": "Tue Dec 01 17:43:11 +0000 2026",
+    "full_text": "RT @LLibertadAvanza: ACUERDO HISTÓRICO PARA LA ARGENTINA 🇦🇷\n\nYPF, ENI y XRG firmaron un acuerdo por una inversión de US$ 50.750 millones qu…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127820723670716854",
+    "created_at": "Tue Dec 01 17:42:48 +0000 2026",
+    "full_text": "RT @DiegoMac227: Tenemos que trabajar para que Milei sea reelecto. En el camino nos vamos a encontrar con traidores, con quienes aceptaron…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127818943272210841",
+    "created_at": "Tue Dec 01 17:35:43 +0000 2026",
+    "full_text": "RT @iasg2710: La presentación de «La moral como política de Estado» deja algo claro: Javier Milei no llegó a la Presidencia para administra…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127818878768046357",
+    "created_at": "Tue Dec 01 17:35:28 +0000 2026",
+    "full_text": "RT @PrivilegioCero: EL RECONOCIMIENTO DE MILEI A SU EQUIPO 🇦🇷\n\nEn la presentación de su libro, @JMilei agradeció especialmente a @KarinaMil…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127818637826208103",
+    "created_at": "Tue Dec 01 17:34:30 +0000 2026",
+    "full_text": "RT @mariaelihuber: \"Es una contradicción pretender ganarle al populismo haciendo populismo\".\n\n— @JMilei\nPresentación de \"La moral como polí…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127818579282104566",
+    "created_at": "Tue Dec 01 17:34:16 +0000 2026",
+    "full_text": "RT @agarra_pala: \"SI LO VEN A SÁNCHEZ, MÁNDENLE SALUDOS DE MI PARTE\"\n@JMilei https://t.co/z0KPWqZvzx",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127818562702381166",
+    "created_at": "Tue Dec 01 17:34:12 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷🇺🇸🇪🇸 | MILEI DESTACÓ EL AVANCE DE LA DERECHA EN AMÉRICA Y REIVINDICÓ LA BATALLA CULTURAL\n\n\"El mapa que era todo roj…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127818534151393666",
+    "created_at": "Tue Dec 01 17:34:06 +0000 2026",
+    "full_text": "RT @centuarg: Hoy es uno de los días más felices de mi vida: Inflación, nunca más!\nLos días más felices fueron, son y serán Mileístas.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127810163725803544",
+    "created_at": "Tue Dec 01 17:00:50 +0000 2026",
+    "full_text": "RT @BreakPointMP: 🤝 MILEI Y CAPUTO RECIBEN AL PRESIDENTE DEL BID EN CASA ROSADA\n📈 El organismo ya respaldó al Gobierno en varias oportunida…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127809944690815133",
+    "created_at": "Tue Dec 01 16:59:58 +0000 2026",
+    "full_text": "RT @PrivilegioCero: UNA OVACIÓN PARA MILEI EN EL PALACIO LIBERTAD 👏\n\nAsí recibieron a @JMilei en la presentación de “La moral como política…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127809836125413443",
+    "created_at": "Tue Dec 01 16:59:32 +0000 2026",
+    "full_text": "RT @Voceria_Ar: REFORMA DE LA CARTA ORGÁNICA DEL BANCO CENTRAL DE LA REPÚBLICA ARGENTINA \n\nDurante el último siglo, el financiamiento del d…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127809821705462173",
+    "created_at": "Tue Dec 01 16:59:28 +0000 2026",
+    "full_text": "RT @Voceria_Ar: FELICITACIONES AL PUEBLO ESPAÑOL POR EL GIRO HACIA LAS IDEAS DE LA LIBERTAD\n\nEl socialismo empobrece y corrompe. Este domin…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127809803938300277",
+    "created_at": "Tue Dec 01 16:59:24 +0000 2026",
+    "full_text": "RT @varelacorina1: El agradecimiento!!...\nNo cambies nunca @JMilei 🫂 https://t.co/grsvv6oaLx",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127809461339226372",
+    "created_at": "Tue Dec 01 16:58:03 +0000 2026",
+    "full_text": "RT @lilialemoine: ⚠️Invito al mentiroso de @CarlosPagni2 a corregir su relato tendencioso.⚠️\n\nMuchas veces @JMilei ha dicho que gobierna pa…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127808944722624843",
+    "created_at": "Tue Dec 01 16:55:59 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷 | MILEI DESMINTIÓ LAS ACUSACIONES SOBRE LA FALTA DE DIÁLOGO DE SU GOBIERNO\n\n@JMilei: \"A mí me gustaría saber cómo…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127808851185381532",
+    "created_at": "Tue Dec 01 16:55:37 +0000 2026",
+    "full_text": "RT @mediceneljefe: Momento histórico en la firma de Argentina LNG. @JMilei definió a @HoracioMarin_ok como el mejor presidente de la histor…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127808824325087555",
+    "created_at": "Tue Dec 01 16:55:31 +0000 2026",
+    "full_text": "RT @lilialemoine: Excelente nota de @alejobongio \nhttps://t.co/gOzwN2JtUm",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127787244891070783",
+    "created_at": "Tue Dec 01 15:29:46 +0000 2026",
+    "full_text": "RT @mariaelihuber: \"No me voy a convertir en una mierda para sostenerme en una silla\".\n\n— @JMilei\nPresentación de \"La moral como política d…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127787193733136712",
+    "created_at": "Tue Dec 01 15:29:34 +0000 2026",
+    "full_text": "RT @ani_liberal: MESAZA!!! @JMilei https://t.co/yDBcfxSALs",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127787168550510600",
+    "created_at": "Tue Dec 01 15:29:28 +0000 2026",
+    "full_text": "RT @globalelectsim: 🇦🇷 Javier Milei is undeniably the strongest electoral hawk in South America, and any opposition candidate who thinks de…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127787048509522155",
+    "created_at": "Tue Dec 01 15:28:59 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷 | MILEI BLINDÓ LA INDEPENDENCIA DEL BANCO CENTRAL\n\nEl vocero presidencial de Milei, Adrián Ravier, destacó la apro…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127787033938550900",
+    "created_at": "Tue Dec 01 15:28:55 +0000 2026",
+    "full_text": "RT @BolsonaroSP: Você acha que se Pedro Sanchez tivesse sido reeleito na Espanha o @JMilei teria dito “torço para que a Espanha dê certo”?…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127786990431003038",
+    "created_at": "Tue Dec 01 15:28:45 +0000 2026",
+    "full_text": "RT @Felii_N: ✅ Con este Proyecto ya son 32 RIGIs aprobados por un total de USD 131.000 millones.\n1) el RIGI es de las leyes mas importantes…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127786936773255646",
+    "created_at": "Tue Dec 01 15:28:32 +0000 2026",
+    "full_text": "RT @JoanaCotar: So wird ein beliebter Staatschef empfangen. @JMilei bei seiner Buchvorstellung gestern Abend in Buenos Aires.\n\nSehr viele j…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127786882146750768",
+    "created_at": "Tue Dec 01 15:28:19 +0000 2026",
+    "full_text": "RT @SPettovelloOK: Gracias @JMilei por la mención a nuestro querido Guillermo.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127785661776203964",
+    "created_at": "Tue Dec 01 15:23:28 +0000 2026",
+    "full_text": "RT @DiegoMac227: Milei hace una mención especial a Guillermo Ferraro, ex ministro de infraestructura que desafortunadamente ya no esta con…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127785355050938563",
+    "created_at": "Tue Dec 01 15:22:15 +0000 2026",
+    "full_text": "RT @fargosi: Juan Carlos de Pablo:\n\n\"Uno podría decir 'no me gusta como funciona el mundo, pero eso se lo dejo a las grandes potencias'.…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127785239871119804",
+    "created_at": "Tue Dec 01 15:21:48 +0000 2026",
+    "full_text": "RT @mediceneljefe: El maldito socialismo fue vencido brutalmente en España. @JMilei celebró la derrota de Pedro Sánchez y le mandó saludos.…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127785207868613102",
+    "created_at": "Tue Dec 01 15:21:40 +0000 2026",
+    "full_text": "RT @SPettovelloOK: .@JMilei https://t.co/ah52Pn2X4I",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127776745612882351",
+    "created_at": "Tue Dec 01 14:48:02 +0000 2026",
+    "full_text": "RT @KarinaMileiOk: Lo dicen ellos no yo…😎",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127771270917902758",
+    "created_at": "Tue Dec 01 14:26:17 +0000 2026",
+    "full_text": "MAGA!",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2127771240853065828",
+    "created_at": "Tue Dec 01 14:26:10 +0000 2026",
+    "full_text": "RT @LuisCaputoAR: Nuevo RIGI aprobado👇\n\nEl comité RIGI aprobó un nuevo proyecto de upstream de la empresa GEOPARK, en sociedad con Gas y Pe…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127770917476458859",
+    "created_at": "Tue Dec 01 14:24:53 +0000 2026",
+    "full_text": "RT @sandrabronzina: Determinación inigualable del presidente! https://t.co/Vyv9GghXnh",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127770658360705169",
+    "created_at": "Tue Dec 01 14:23:51 +0000 2026",
+    "full_text": "RT @AleCiroAlvarez: Clarito, el equilibrio fiscal se defiende! https://t.co/Gvhu5BpNT6",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127770637976379700",
+    "created_at": "Tue Dec 01 14:23:46 +0000 2026",
+    "full_text": "RT @SPettovelloOK: .@JMilei https://t.co/F1z8S02HhI",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127770620079321260",
+    "created_at": "Tue Dec 01 14:23:42 +0000 2026",
+    "full_text": "RT @mediceneljefe: 614 metros de hojas con las medidas de un gobierno que hizo más que 100 años de historia argentina. @JMilei lo explicó y…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127770579776196833",
+    "created_at": "Tue Dec 01 14:23:32 +0000 2026",
+    "full_text": "RT @mediceneljefe: No va a hacer populismo para sostenerse en una silla. @JMilei plantea la batalla: el Estado empobrecedor de los últimos…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127770522897305824",
+    "created_at": "Tue Dec 01 14:23:19 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷 | “VAMOS A MANTENER A RAJATABLA EL EQUILIBRIO FISCAL”: El presidente Javier Milei (@JMilei) aseguró que utilizará…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127770456899944531",
+    "created_at": "Tue Dec 01 14:23:03 +0000 2026",
+    "full_text": "RT @axelwahnish: ¡Postales de un aterrizaje HISTÓRICO! https://t.co/Of6GcJKK5y",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127770408334016587",
+    "created_at": "Tue Dec 01 14:22:52 +0000 2026",
+    "full_text": "RT @LuisCaputoAR: Mantuvimos una muy buena reunión junto al viceministro, @JoseLuisDazaAR, el secretario de Coordinación de Producción, @PA…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127770385496072607",
+    "created_at": "Tue Dec 01 14:22:46 +0000 2026",
+    "full_text": "RT @FlavioArenales: Tremendo el presidente que pusimos\n@JMilei https://t.co/w2snrL0voR",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127770150438834200",
+    "created_at": "Tue Dec 01 14:21:50 +0000 2026",
+    "full_text": "FENÓMENO BARRIAL",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2127770119665279035",
+    "created_at": "Tue Dec 01 14:21:43 +0000 2026",
+    "full_text": "RT @elduckpost: 🇩🇪🇦🇷 | Alice Weidel, líder de la derecha alemana con AfD, defendió a Milei y cuestionó las críticas a su política monetaria…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127769782929756513",
+    "created_at": "Tue Dec 01 14:20:22 +0000 2026",
+    "full_text": "RT @JonatanViale: La mayoría silenciosa no se calla más.\n\nSe cansó de los patoteros que se creen dueños de la educación pública.\n\nGran reac…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127769632790483302",
+    "created_at": "Tue Dec 01 14:19:47 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷 | MILEI REIVINDICÓ LOS RESULTADOS DE SU GOBIERNO DURANTE LA PRESENTACIÓN DE SU NUEVO LIBRO \"LA MORAL COMO POLÍTICA…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127769519221264464",
+    "created_at": "Tue Dec 01 14:19:20 +0000 2026",
+    "full_text": "RT @SPettovelloOK: La ministra de Capital Humano, Sandra Pettovello, acompañó al presidente Javier Milei en la presentación de su libro \"La…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127769353525309752",
+    "created_at": "Tue Dec 01 14:18:40 +0000 2026",
+    "full_text": "RT @pike_capit3704: - \"Que vienen los de la motosierra como Milei!\"\n- Entonces estás diciendo que hiciste lo mismo que hizo Alberto Fernánd…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127769263972725020",
+    "created_at": "Tue Dec 01 14:18:19 +0000 2026",
+    "full_text": "RT @Antitodo01: Díganle a @sanchezcastejon que el Javito le manda saludos. https://t.co/vpTARf8ESN",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127769045097234586",
+    "created_at": "Tue Dec 01 14:17:27 +0000 2026",
+    "full_text": "RT @EconomiaMises: “El libre mercado es el sistema económico más moral porque se basa en el intercambio voluntario y el beneficio mutuo.”…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127768992710308030",
+    "created_at": "Tue Dec 01 14:17:14 +0000 2026",
+    "full_text": "RT @DiegoMac227: Si considero que el déficit fiscal es inmoral porque le jode la vida, digamos, si emito a los vulnerables. Si tomo deuda,…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127768832680878490",
+    "created_at": "Tue Dec 01 14:16:36 +0000 2026",
+    "full_text": "RT @DiegoMac227: Nosotros creemos que los argentinos no van a votar para atrás. Y, además, es la primera vez en la historia que un candidat…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127768785029341292",
+    "created_at": "Tue Dec 01 14:16:25 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷 | MILEI ANTICIPÓ UNA NUEVA OLA DE REFORMAS A PARTIR DE DICIEMBRE DE 2027\n\n@JMilei: \"Si replicamos la elección del…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127768680230539462",
+    "created_at": "Tue Dec 01 14:16:00 +0000 2026",
+    "full_text": "RT @mediceneljefe: Si los argentinos deciden, habrá cuatro tomos más hasta 2031. @JMilei presentó la bitácora de su gestión y dejó en claro…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127768621862559988",
+    "created_at": "Tue Dec 01 14:15:46 +0000 2026",
+    "full_text": "RT @DiegoMac227: Arranco diciendo Maquiavelo ha muerto. En general la palabra Maquiavelo en el mundo se busca veinte millones de veces por…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127768421601284570",
+    "created_at": "Tue Dec 01 14:14:58 +0000 2026",
+    "full_text": "RT @fargosi: Súper, durante la tarde-noche, un apasionante evento con el único Presidente que, como dijo Juan  Carlos de Pablo, escribe lib…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127752764822290569",
+    "created_at": "Tue Dec 01 13:12:45 +0000 2026",
+    "full_text": "RT @FAST_GAST: Magjstral presentacion de la ultima gran obra del presidente @JMilei : \" La Moral Como Politica de Estado( tomos I,II y III)…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127752339272380881",
+    "created_at": "Tue Dec 01 13:11:04 +0000 2026",
+    "full_text": "RT @Libertador_ARG: “El socialismo es lo peor que le pasó al mundo.” https://t.co/j18O6doAzd",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127752273300189595",
+    "created_at": "Tue Dec 01 13:10:48 +0000 2026",
+    "full_text": "RT @InMilei: 🇪🇸 “The damned socialism was, luckily, brutally defeated in Spain. If you see Sánchez, send him greetings from me.” 😂\n\n“It see…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127752062167310483",
+    "created_at": "Tue Dec 01 13:09:57 +0000 2026",
+    "full_text": "DESENMASCARANDO OPERETAS",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2127751995855351863",
+    "created_at": "Tue Dec 01 13:09:42 +0000 2026",
+    "full_text": "RT @LRadolovichh: Las operetas cada vez duran menos. Argentina con Javier Milei seguirá creciendo y les tocará soportar , no pasarán!! No O…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127751189156536490",
+    "created_at": "Tue Dec 01 13:06:29 +0000 2026",
+    "full_text": "FENÓMENO BARRIAL",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2127751164183667044",
+    "created_at": "Tue Dec 01 13:06:23 +0000 2026",
+    "full_text": "RT @Mileistesfr: On traite Milei de fou. En Argentine, c'est pourtant lui qui fait reculer le « quilombo » (le bordel). Ce mot bien argenti…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127750839217385962",
+    "created_at": "Tue Dec 01 13:05:06 +0000 2026",
+    "full_text": "RT @istMilei: Le idee di libertà che @JMilei ha acceso in Argentina continuano a conquistare il mondo. \nLo statalismo arretra e torna la sp…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127750802399805798",
+    "created_at": "Tue Dec 01 13:04:57 +0000 2026",
+    "full_text": "RT @Cancilleria_Ar: 50 años de la adopción de la Resolución 31/49 de la Asamblea General de las Naciones Unidas\n\n📎https://t.co/CkXCHr3wuO h…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127750763443040761",
+    "created_at": "Tue Dec 01 13:04:48 +0000 2026",
+    "full_text": "FENÓMENO BARRIAL \n\nThis Riviera mayor wants to bring Javier Milei’s chainsaw politics to France https://t.co/Z6EgacHyRu",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2127748168439705680",
+    "created_at": "Tue Dec 01 12:54:29 +0000 2026",
+    "full_text": "DESENMASCARANDO A OPERADOR",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2127748076076978300",
+    "created_at": "Tue Dec 01 12:54:07 +0000 2026",
+    "full_text": "RT @AgustinLaje: El editorial de anoche de Carlos Pagni representa un esfuerzo sobrehumano para construir una curiosa narrativa sobre las e…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127744304755904958",
+    "created_at": "Tue Dec 01 12:39:08 +0000 2026",
+    "full_text": "RT @DarioEpstein: YPF anuncio una inversión de U$ 50.000 millones asociada con ENI y XRG.\nBásicamente es transformar el gas natural de Vaca…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2127738729468957092",
+    "created_at": "Tue Dec 01 12:16:59 +0000 2026",
+    "full_text": "RT @fargosi: Cuando @JMilei dice y repite que no transará con el populismo solo para ser reelecto, pone en acto una máxima sanmartiniana qu…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
     "id": "2127650335397130556",
     "created_at": "Tue Dec 01 06:25:44 +0000 2026",
     "full_text": "RT @Turios: “LA MORAL COMO POLÍTICA DE ESTADO” \n\nAcompañando al presidente @JMilei en la presentación de su nuevo libro.\nLa batalla cultura…",
