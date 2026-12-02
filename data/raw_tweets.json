@@ -1,5 +1,229 @@
 [
   {
+    "id": "2128147654899081337",
+    "created_at": "Wed Dec 02 15:21:54 +0000 2026",
+    "full_text": "RT @dlacalle: Pero qué maravilla...",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128147640369967497",
+    "created_at": "Wed Dec 02 15:21:51 +0000 2026",
+    "full_text": "RT @FraukePetry: Solange es Menschen wie  @JMilei in der Casa Rosada gibt, haben die Menschheit und die Freiheit eine Chance.\nWir haben übe…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128147527400562938",
+    "created_at": "Wed Dec 02 15:21:24 +0000 2026",
+    "full_text": "RT @RespOficial_Arg: El Presidente @JMilei invita a los inversores que adhieren al RIGI a descubrir el mejor talento argentino, y a los pro…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128147515157500051",
+    "created_at": "Wed Dec 02 15:21:21 +0000 2026",
+    "full_text": "RT @RespOficial_Arg: El Presidente @JMilei anticipa el Super RIGI, el próximo paso para traer al país industrias que todavía no existen acá…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128147502155100570",
+    "created_at": "Wed Dec 02 15:21:18 +0000 2026",
+    "full_text": "RT @RespOficial_Arg: El Presidente @JMilei afirma que el RIGI es la política industrial más importante de la historia del país, con más de…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128147489823870984",
+    "created_at": "Wed Dec 02 15:21:15 +0000 2026",
+    "full_text": "RT @RespOficial_Arg: El Presidente @JMilei, en la apertura de la Segunda Ronda de Negocios del Régimen de Incentivo para Grandes Inversione…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128147447276777777",
+    "created_at": "Wed Dec 02 15:21:05 +0000 2026",
+    "full_text": "RT @fedesturze: SEGUIMOS BAJANDO LOS COSTOS DE LA LOGÍSTICA. Hasta hoy, una carga que llegaba en avión a Ezeiza podía seguir hasta su desti…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128147433787994216",
+    "created_at": "Wed Dec 02 15:21:01 +0000 2026",
+    "full_text": "RT @renvalente: Con la Reforma Laboral impulsada por el gobierno de @JMilei llegó el FAL, el Fondo de Asistencia Laboral. Es una EXCELENTE…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128124916801179720",
+    "created_at": "Wed Dec 02 13:51:33 +0000 2026",
+    "full_text": "RT @Libertador_ARG: \"SI LOS ARGENTINOS DECIDEN HABRÁ 4 TOMOS MAS HASTA 2031\"\n\n\"PREPÁRENSE PARA EL 11 DE DICIEMBRE DEL 2027 CON LAS REFORMAS…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128124538772709527",
+    "created_at": "Wed Dec 02 13:50:03 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇩🇪🇦🇷 | REPUDIABLE: La izquierda alemana le pidió al servicio de inteligencia interior censurar al Instituto Mises por…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128124448368664594",
+    "created_at": "Wed Dec 02 13:49:41 +0000 2026",
+    "full_text": "RT @martinvars: Parece que muchas mujeres se dieron cuenta que Vox las protegía y PSOE no.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128124411316171237",
+    "created_at": "Wed Dec 02 13:49:32 +0000 2026",
+    "full_text": "RT @ElTarotDeRosita: EL JAVO ES UN ALMA PURA, SIN MALDAD 🥹 https://t.co/blwR1Xpprx",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128124131296129165",
+    "created_at": "Wed Dec 02 13:48:26 +0000 2026",
+    "full_text": "RT @manuel_llamas: MARAVILLOSA https://t.co/0MnWIJt090",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128123788336177476",
+    "created_at": "Wed Dec 02 13:47:04 +0000 2026",
+    "full_text": "RT @fargosi: $131.800 millones.\n\nEs lo que tuvo que poner la Nación entre enero y octubre para cubrir tratamientos médicos que la Provincia…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128123671642247515",
+    "created_at": "Wed Dec 02 13:46:36 +0000 2026",
+    "full_text": "RT @braga_dito: MILEI NO CAMBIÓ LOS NÚMEROS POR LA MORAL. ABASCAL CAMBIÓ LA HISTORIA\n\nHoy, Gonzalo Abascal publica en Clarín \"Milei guardó…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128123565216026780",
+    "created_at": "Wed Dec 02 13:46:11 +0000 2026",
+    "full_text": "RT @EmaStreetP: Con los pibes de la Juventud de La Libertad Avanza laburando a full para el evento nacional de la juventud 💜🙌\n\nLos esperamo…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128123438548050054",
+    "created_at": "Wed Dec 02 13:45:41 +0000 2026",
+    "full_text": "RT @agarra_pala: 💣 MILEI TIRÓ UN BOMBAZO TREMENDO Y ATENDIÓ A TODOS LOS KUKAS QUE NO HACEN MAS QUE CRITICAR\n\n💥 \"La gente que HACE O NO HACE…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128090860117950966",
+    "created_at": "Wed Dec 02 11:36:13 +0000 2026",
+    "full_text": "RT @SPettovelloOK: Gracias @JoseLuisDazaAR por tu generosidad y por tu sensibilidad. Te admiro muchísimo.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128090345141305345",
+    "created_at": "Wed Dec 02 11:34:10 +0000 2026",
+    "full_text": "RT @fedesturze: Vox reclama la creación de un Ministerio de Desregulación para reducir el gasto. Epa https://t.co/MjRExlXS6K vía @elEconomi…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128090265936171221",
+    "created_at": "Wed Dec 02 11:33:52 +0000 2026",
+    "full_text": "RT @JMileiInstitut: Das Milei-Institut zu Besuch bei @JMilei in Buenos Aires.\n\nEin besonderer Tag für unser noch junges Institut. Wir bedan…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128088725850657145",
+    "created_at": "Wed Dec 02 11:27:44 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷 | UN REPOSTERO BANCÓ A MILEI Y AFIRMÓ QUE NO SOLO LLEGA A FIN DE MES, SINO QUE TIENE UN 30% MÁS DE TRABAJO QUE ANT…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128088549857612278",
+    "created_at": "Wed Dec 02 11:27:02 +0000 2026",
+    "full_text": "RT @AndreaFreguia: Sabemos que la convicción es tan grande que no se Va a mover un milímetro del plan que tiene trazado. Gracias Javier 🙏🇦🇷",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128088420417171672",
+    "created_at": "Wed Dec 02 11:26:32 +0000 2026",
+    "full_text": "FENÓMENO BARRIAL",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2128088344961626550",
+    "created_at": "Wed Dec 02 11:26:14 +0000 2026",
+    "full_text": "RT @martinvars: Alemanes en Argentina tratando de entender cómo se desregula el trabajo innecesario de generaciones de burócratas. Nunca me…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128088279027220489",
+    "created_at": "Wed Dec 02 11:25:58 +0000 2026",
+    "full_text": "RT @SPettovelloOK: La ministra Sandra Pettovello recibió en la sede de Capital Humano al embajador argentino en Francia, Ian Sielecki.\n\nDur…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128088218801238176",
+    "created_at": "Wed Dec 02 11:25:43 +0000 2026",
+    "full_text": "RT @pabloquirno: Fue un honor participar del evento anual de la @DAIAArgentina en el MALBA. \n\nMe conmueve profundamente el reconocimiento q…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128081792569635054",
+    "created_at": "Wed Dec 02 11:00:11 +0000 2026",
+    "full_text": "RT @JoanaCotar: Es gibt Tage, die einem lange in Erinnerung bleiben werden. Heute war so einer.\n\nGemeinsam mit meinen Kollegen vom Milei-In…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128081763448594705",
+    "created_at": "Wed Dec 02 11:00:04 +0000 2026",
+    "full_text": "RT @AdrianRavier: Mientras @JMilei sea Presidente va a haber equilibrio fiscal",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128081733106933882",
+    "created_at": "Wed Dec 02 10:59:57 +0000 2026",
+    "full_text": "RT @SecGralNacion: TALENTO, TRABAJO Y SABOR ARGENTINO\n\nLa Secretaria General de la Presidencia, @KarinaMileiOk , recorrió la planta de prod…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128081711384744282",
+    "created_at": "Wed Dec 02 10:59:52 +0000 2026",
+    "full_text": "RT @jmilei_english: Yesterday, I presented my book, \"La moral como política de Estado.\" In just over 30 months, we have achieved more than…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2128081300640645458",
+    "created_at": "Wed Dec 02 10:58:14 +0000 2026",
+    "full_text": "SACARLE LA CARETA A LOS KUKAS",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2128081184282354002",
+    "created_at": "Wed Dec 02 10:57:46 +0000 2026",
+    "full_text": "RT @DiegoMac227: Tal como dice Majul, la orden es presionar a la gente en la calle para que hablen mal de Milei, del gobierno y luego mostr…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
     "id": "2127965305120895055",
     "created_at": "Wed Dec 02 03:17:19 +0000 2026",
     "full_text": "RT @KrCarlit: No hay NADA más satisfactorio que ver a tu propio país salir adelante.\n@JMilei | \"Esta tarea, les puedo asegurar que es una t…",
