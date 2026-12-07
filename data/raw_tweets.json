@@ -1,5 +1,705 @@
 [
   {
+    "id": "2129918341825372554",
+    "created_at": "Mon Dec 07 12:37:59 +0000 2026",
+    "full_text": "RT @YamileTomassoni: SEGUIMOS HACIENDO HISTORIA. \n\nHay momentos que se sienten profundamente en el corazón, y lo vivido en Rosario en el Co…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129918132391125310",
+    "created_at": "Mon Dec 07 12:37:09 +0000 2026",
+    "full_text": "RT @ZEROlibertario: date por meado pequeñuelo",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129918012018807177",
+    "created_at": "Mon Dec 07 12:36:40 +0000 2026",
+    "full_text": "RT @nadiajmarquez: Esto es ATROCIDAD disfrazada de procedimientos democráticos. \nHAGAMOS GRANDE A LA ARGENTINA Y DEMOSTRÉMOSLE A LOS GOLPIS…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129917919819669686",
+    "created_at": "Mon Dec 07 12:36:18 +0000 2026",
+    "full_text": "RT @lilialemoine: Para los que no sepan, \"planta permanente\" es prácticamente \"indespedible\". \nVilarruel metió familiares para que vivan de…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129917828253827077",
+    "created_at": "Mon Dec 07 12:35:56 +0000 2026",
+    "full_text": "RT @AlanWentin21322: UN PRESIDENTE QUE DA ESPERANZAS\n@JMilei está cambiando el país y nos rejuvenece. Somos todos jóvenes. Somos todos el J…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129917686100476172",
+    "created_at": "Mon Dec 07 12:35:22 +0000 2026",
+    "full_text": "RT @juanfloreschaar: Encomendarle Capital Humano a @SPettovelloOK ha sido un acierto gigante por parte de Milei. Mientras otros hablan de “…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129917547726209416",
+    "created_at": "Mon Dec 07 12:34:49 +0000 2026",
+    "full_text": "RT @Santiago_Oria: Espectacular incorporación al repertorio violeta.  https://t.co/SfOqvd48Lv",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129917491811889284",
+    "created_at": "Mon Dec 07 12:34:36 +0000 2026",
+    "full_text": "RT @SBetschinger: In Deutschland wählen (zu) viele Jugendliche linke Knechtschaft. In Argentinien entscheiden sie sich für Freiheit und Sel…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129917451131294114",
+    "created_at": "Mon Dec 07 12:34:26 +0000 2026",
+    "full_text": "RT @rcas1: Los mismos que dicen \"importan chucherías\", son los mismos que al campo le dicen \"exporta sin valor agregado\".\n\nLas dos frases n…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129917318289293822",
+    "created_at": "Mon Dec 07 12:33:55 +0000 2026",
+    "full_text": "RT @fargosi: Presiones a la libertad de prensa, eran las de antes. https://t.co/pPMNhSTGTj",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129917229344944163",
+    "created_at": "Mon Dec 07 12:33:34 +0000 2026",
+    "full_text": "RT @romidiezok: MILEI 2027 !!!! \nOjalá fueras eterno @JMilei \nEs un privilegio ser contemporáneos tuyos!! \nVLLC!!!!",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129916846258196908",
+    "created_at": "Mon Dec 07 12:32:02 +0000 2026",
+    "full_text": "RT @DiegoMac227: El odio que le tienen a Milei y todas las operetas que se fabrican no provienen de una convicción que pueda tener una pers…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129786161782530275",
+    "created_at": "Mon Dec 07 03:52:45 +0000 2026",
+    "full_text": "RT @carovallsanz: #YoLoVuelvoAVotar  📢🇦🇷✝️✨️\n\n💜 https://t.co/YlrN73fRm2",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129786140441919711",
+    "created_at": "Mon Dec 07 03:52:40 +0000 2026",
+    "full_text": "RT @agarra_pala: ARGENTINA TIENE FUTURO. ARGENTINA SERÁ PRÓSPERA. ¡VIVA LA LIBERTAD, CARAJO!\n@JMilei https://t.co/MCFmNrtUUW",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129786121513029854",
+    "created_at": "Mon Dec 07 03:52:35 +0000 2026",
+    "full_text": "RT @fargosi: #YoLoVuelvoAVotar",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129786085328801979",
+    "created_at": "Mon Dec 07 03:52:26 +0000 2026",
+    "full_text": "RT @Libertherians: “Les doy mi palabra de que mientras yo sea presidente recorreremos este camino hasta el final, sin populismo y con las i…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129785962532106655",
+    "created_at": "Mon Dec 07 03:51:57 +0000 2026",
+    "full_text": "RT @EconomiaMises: “Los socialistas proponen redistribuir la riqueza porque son incapaces de crearla.”\n\n@JMilei",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129785899189715453",
+    "created_at": "Mon Dec 07 03:51:42 +0000 2026",
+    "full_text": "RT @Walterelunico71: Ninguno es KUKA gratis 💀👇👇",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129785808840212534",
+    "created_at": "Mon Dec 07 03:51:20 +0000 2026",
+    "full_text": "RT @agarra_pala: EL JAVO SE METIÓ EN EL POGO Y DESATÓ LA LOCURA TOTAL\n@JMilei https://t.co/OxE7F9L561",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129785615235305674",
+    "created_at": "Mon Dec 07 03:50:34 +0000 2026",
+    "full_text": "RT @NegroCensurado: Que ENORME acierto fue esta mujer que Milei puso al frente de Capital Humano. \nEl trabajo que hace es gigante. https://…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129784989566861461",
+    "created_at": "Mon Dec 07 03:48:05 +0000 2026",
+    "full_text": "RT @lanacionmas: 💬 \"Este proyecto lo llamo cuasi imposible\"\n\nEl presidente y CEO de YPF, Horacio Marín, explicó las dificultades de escala…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129784759601565821",
+    "created_at": "Mon Dec 07 03:47:10 +0000 2026",
+    "full_text": "RT @Felii_N: Estamos en 2001 https://t.co/EeI9KQ4nrr",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129784552902021538",
+    "created_at": "Mon Dec 07 03:46:21 +0000 2026",
+    "full_text": "RT @barbiepiscu: Solo quedaron 56 libros.\n\nNah nah, lo que mueve el javo es impresionante https://t.co/o2J5iKt8Ky",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129784519666356548",
+    "created_at": "Mon Dec 07 03:46:13 +0000 2026",
+    "full_text": "RT @DiegoMac227: Nada es imposible para quienes defendemos una causa noble. Nuestra fuerza nace de las convicciones, nuestra perseverancia…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129783936918102059",
+    "created_at": "Mon Dec 07 03:43:54 +0000 2026",
+    "full_text": "RT @alde68: Tutti dicevano che se i libertari si fossero presentati alle elezioni avrebbero preso lo zerovirgola.\nPoi di presentò Milei.\n😂🤣",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129783753778110514",
+    "created_at": "Mon Dec 07 03:43:11 +0000 2026",
+    "full_text": "RT @lilialemoine: Está con Villarruel... van a armar un montón de frentes falopa junto con las viudas a ver si rascan 3 o 4 puntos.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129783573183877498",
+    "created_at": "Mon Dec 07 03:42:27 +0000 2026",
+    "full_text": "RT @fundfaro: “Al kirchnerismo jamás le importó la educación. En 2023, apenas 13 de cada 100 estudiantes secundarios lograban terminar sus…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129783401867518148",
+    "created_at": "Mon Dec 07 03:41:47 +0000 2026",
+    "full_text": "RT @agarra_pala: 💣 | MAJUL PUSO EN EVIDENCIA EL PAPELÓN DE AGUSTÍN SALVIA QUE LE ENCONTRARON GRAVES INCONSISTENCIAS A LOS NÚMEROS DE LA UCA…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129777399130681512",
+    "created_at": "Mon Dec 07 03:17:55 +0000 2026",
+    "full_text": "RT @johalibertaria: “Hagamos que el futuro le gane al pasado.” @JMilei https://t.co/El1ObEpM29",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129775875755217385",
+    "created_at": "Mon Dec 07 03:11:52 +0000 2026",
+    "full_text": "RT @lisandroalm: Tenemos la posibilidad de seguir eliminando los abusos de la política tradicional casta.\n\nTerminar con regulaciones e impu…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129775828053393753",
+    "created_at": "Mon Dec 07 03:11:41 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷 | Axel Kicillof despilfarró $32.925 millones en pauta oficial entre enero y septiembre de 2026, y El Destape dupli…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129775755114475710",
+    "created_at": "Mon Dec 07 03:11:23 +0000 2026",
+    "full_text": "RT @ViejoLibertario: ¡Ah, pero @JMilei le da RT a un video hecho con IA! https://t.co/LIfWO3Cf5e",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129775648474321395",
+    "created_at": "Mon Dec 07 03:10:58 +0000 2026",
+    "full_text": "RT @julianyosovitch: Extraña crisis y caída del consumo con la costa estallada en el finde largo",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129775580480413850",
+    "created_at": "Mon Dec 07 03:10:42 +0000 2026",
+    "full_text": "RT @danielscioli: Viva Mar del Plata! ¡Viva Argentina! 🇦🇷\n\nPlaya Grande, ahora\n6 de diciembre de 2026 https://t.co/9lhijNHBu9",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129775073032585278",
+    "created_at": "Mon Dec 07 03:08:41 +0000 2026",
+    "full_text": "RT @EconomiaMises: “El Estado nada produce, sólo puede confiscar lo que otros han producido. El Estado, por tanto, nada puede garantizarnos…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129774671923192103",
+    "created_at": "Mon Dec 07 03:07:05 +0000 2026",
+    "full_text": "RT @NegroCensurado: Con la tuya bonaerense",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129774644961943671",
+    "created_at": "Mon Dec 07 03:06:59 +0000 2026",
+    "full_text": "RT @CoherenciaFavor: https://t.co/H2M5gY3Uf0",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129774189322043419",
+    "created_at": "Mon Dec 07 03:05:10 +0000 2026",
+    "full_text": "RT @Joakosuarez__: 2027. Se viene el segundo baile morboso https://t.co/KTvQdRTFbD",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129774115510714412",
+    "created_at": "Mon Dec 07 03:04:53 +0000 2026",
+    "full_text": "RT @jumoura182: Che Guevara prometeu\nacabar com o\ncapitalismo.\n\nO capitalismo pegou sua foto, imprimiu em camisetas e vendeu\npara os idiota…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129773403863200014",
+    "created_at": "Mon Dec 07 03:02:03 +0000 2026",
+    "full_text": "RT @CShahmorad: Esta monstruosidad de gente no es un equipo, es una gran familia y todo gracias a tu esfuerzo constante @romidiezok 💜\nVLLC!…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129772780048486777",
+    "created_at": "Mon Dec 07 02:59:34 +0000 2026",
+    "full_text": "RT @agarra_pala: 🔥 💣 | LA VERDADERA REBELDÍA ESTÁ CON MILEI: AGUSTÍN LAJE EXPLICÓ POR QUÉ LOS JÓVENES LE DAN LA ESPALDA A 16 AÑOS DE POPULI…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129772374228677018",
+    "created_at": "Mon Dec 07 02:57:57 +0000 2026",
+    "full_text": "RT @nadiajmarquez: El 95% de los periodistas son una mugre.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129772354045657525",
+    "created_at": "Mon Dec 07 02:57:53 +0000 2026",
+    "full_text": "RT @fargosi: Excelente análisis de @cosimanos 👏👏👏👏👏👏",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129772329588662300",
+    "created_at": "Mon Dec 07 02:57:47 +0000 2026",
+    "full_text": "RT @DiegoMac227: La que vive hablando de justicia social y de la pobreza, es la que cobra casi un millón de dolares de pauta, o sea, Kicill…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129771308904759494",
+    "created_at": "Mon Dec 07 02:53:43 +0000 2026",
+    "full_text": "RT @MandrilandiaX: Aeroparque EXPLOTADO\nCalle Corrientes EXPLOTADA\nLos shoppings EXPLOTADOS\nLos restaurantes EXPLOTADOS\n\nQUÉ RECESIÓN MÁS L…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129770821040079075",
+    "created_at": "Mon Dec 07 02:51:47 +0000 2026",
+    "full_text": "RT @GordoVlad: Está rara la crisis del 2001 versión Milei. https://t.co/IwCmSarB6P",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129770511785689441",
+    "created_at": "Mon Dec 07 02:50:33 +0000 2026",
+    "full_text": "RT @DiegoMac227: El problema que tiene la casta es que Milei siempre ha dicho la verdad, incluso cuando esa verdad resultaba incómoda para…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129770223326625975",
+    "created_at": "Mon Dec 07 02:49:25 +0000 2026",
+    "full_text": "RT @Santiago_Oria: LA CRISIS MAS LOCA DEL MUNDO",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129770140669559140",
+    "created_at": "Mon Dec 07 02:49:05 +0000 2026",
+    "full_text": "RT @luisrodriguezrm: Tranquilos, Julia Mengolini recibió 831 mil dólares en pauta ✉️ de la PBA. https://t.co/lAPbTMdRwb",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129770093072498768",
+    "created_at": "Mon Dec 07 02:48:54 +0000 2026",
+    "full_text": "RT @Tv_Libertaria: 🚨2023: Jamás acordaría con el Kirchnerismo\n\n😰2026: Acordaría con Cristina Kirchner a pesar que ESTE PRESA https://t.co/M…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129770068200333551",
+    "created_at": "Mon Dec 07 02:48:48 +0000 2026",
+    "full_text": "RT @1dolar1austral: Bueno la macrisis de Milei ahora llegó al UNICENTER https://t.co/SyKOC5rElX",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129769554197000583",
+    "created_at": "Mon Dec 07 02:46:45 +0000 2026",
+    "full_text": "RT @agarra_pala: 💣 🌶️ | NO SE GUARDÓ NADA: EL BRUTAL DESCARGO DE TOMÁS DENTE CONTRA LOS PERIODISTAS ENSOBRADOS MILLONARIOS DEL KIRCHNERISMO…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129769371052515358",
+    "created_at": "Mon Dec 07 02:46:01 +0000 2026",
+    "full_text": "RT @JBouttet: 👉🏻Nos dijeron que la juventud ya no estaba con @jmilei y vinimos 10.000 pibes de todo el país a Rosario a mostrar que no es a…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129769310306378208",
+    "created_at": "Mon Dec 07 02:45:47 +0000 2026",
+    "full_text": "RT @patoenero: \"PERIODISTAS apósteles\" 💪\n\nSi te gusta el durazno bancate la pelusa. \n\nPorque además se nota demasiado la pauta y eso genera…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129769236000039411",
+    "created_at": "Mon Dec 07 02:45:29 +0000 2026",
+    "full_text": "RT @Tomidiazcueto: Si algo faltaba, el propio Martín Rozada de UTDT sale a cruzar a Salvia de la UCA diciendo que es poco serio el informe…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129769183927763338",
+    "created_at": "Mon Dec 07 02:45:17 +0000 2026",
+    "full_text": "RT @MILEISTAMILEI: LA LIBERTAD AVANZA, @JMilei 2027 🗽💜🇦🇷 https://t.co/t8jeNLkZyj",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129769160129294803",
+    "created_at": "Mon Dec 07 02:45:11 +0000 2026",
+    "full_text": "RT @toquimendez: La UCA debería dedicarse a la formación universitaria y nada más. Ponerse a medir una situación social del país es para té…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129769106429645053",
+    "created_at": "Mon Dec 07 02:44:58 +0000 2026",
+    "full_text": "RT @micolpontiero: Con razón Mongolini se inmola por la Cau$a",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129769032639283567",
+    "created_at": "Mon Dec 07 02:44:41 +0000 2026",
+    "full_text": "RT @AleMonteoliva: DELINCUENTES EXTRANJEROS: ACÁ, ¡NO!\n\nCon pedido de captura de INTERPOL, estos dos europeos creyeron que podían esconders…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129769003983773924",
+    "created_at": "Mon Dec 07 02:44:34 +0000 2026",
+    "full_text": "RT @mariaelihuber: Mi diferencia con la izquierda está en el concepto de igualdad: defiendo la igualdad ante la ley, no la imposición de re…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129768910241099933",
+    "created_at": "Mon Dec 07 02:44:12 +0000 2026",
+    "full_text": "RT @camirvrd: LA JUVENTUD ES DE JAVIER MILEI",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129768786240717297",
+    "created_at": "Mon Dec 07 02:43:42 +0000 2026",
+    "full_text": "RT @DiegoMac227: Les recomiendo la lectura de mi nuevo artículo \"No robarás\", un artículo que aborda una cuestión fundamental para comprend…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129768665629282574",
+    "created_at": "Mon Dec 07 02:43:13 +0000 2026",
+    "full_text": "RT @TraductorTeAma: 🇦🇷✅️ LOS 25 IMPUESTOS QUE MILEI YA ELIMINÓ O BAJÓ.\nExplicación de por qué le sirven tanto al laburante como al que tien…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129768361542250858",
+    "created_at": "Mon Dec 07 02:42:01 +0000 2026",
+    "full_text": "RT @fargosi: Foto que no viste ni verás en los medios  https://t.co/filjPLbtLM",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129766313774010567",
+    "created_at": "Mon Dec 07 02:33:53 +0000 2026",
+    "full_text": "RT @ViejoLibertario: MILEI Y EL DÍA EN QUE LA REBELDÍA CAMBIÓ DE VEREDA\n\nSiempre y en todo lugar, la juventud se rebeló contra el poder de…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129766066096157089",
+    "created_at": "Mon Dec 07 02:32:53 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷🇧🇷🇺🇸 | PABLO QUIRNO DESTRUYÓ A MARÍA O'DONNELL TRAS SALIR EN DEFENSA DE LULA Y CRITICAR EL ACUERDO COMERCIAL ENTRE…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129766034521342270",
+    "created_at": "Mon Dec 07 02:32:46 +0000 2026",
+    "full_text": "RT @BenArgentino: 100% real: Cl@rin meta y meta tirar títulos en sus múltiples medios para sabotear un posible acuerdo entre LLA y el Pro.…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129765978557038687",
+    "created_at": "Mon Dec 07 02:32:33 +0000 2026",
+    "full_text": "RT @mediceneljefe: La historia de los jóvenes y la de Javier Milei siempre estuvieron unidas. VLLC!!! @JMilei @KarinaMileiOk  https://t.co/…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129765958151528620",
+    "created_at": "Mon Dec 07 02:32:28 +0000 2026",
+    "full_text": "RT @lilialemoine: Que las contratara no seria el problema... el problema es que las pasó a planta permanente... y en tiempo record. Hay per…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129765696045224366",
+    "created_at": "Mon Dec 07 02:31:25 +0000 2026",
+    "full_text": "RT @braga_dito: LA NACIÓN ofrece más salarios, crédito y obra pública como receta para crecer. Pero Argentina conoce el resultado de confun…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129765574578254127",
+    "created_at": "Mon Dec 07 02:30:56 +0000 2026",
+    "full_text": "RT @indignadoxd: ¡La crisis más rara del mundo! La costa argentina completamente explotada por el fin de semana largo, playas repletas de t…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129764980031447353",
+    "created_at": "Mon Dec 07 02:28:35 +0000 2026",
+    "full_text": "RT @DiegoMac227: Milei también tiene derecho a ejercer su libertad de expresión, como cualquier otro ciudadano. El hecho de ocupar la Presi…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129764838410784860",
+    "created_at": "Mon Dec 07 02:28:01 +0000 2026",
+    "full_text": "RT @LLibertadAvanza: La historia de los jóvenes y la de Javier Milei siempre estuvieron unidas. VLLC!!! https://t.co/sO4rpUN89D",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129764750758162692",
+    "created_at": "Mon Dec 07 02:27:40 +0000 2026",
+    "full_text": "RT @agarra_pala: 👏 🌶️ | TREMENDO: TOMI DENTE FUE CLARÍSIMO Y LE ACLARO LOS PUNTOS A TODOS LOS QUE VAN EN CONTRA DE MILEI DESPUÉS DE QUE EL…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129764601839624352",
+    "created_at": "Mon Dec 07 02:27:04 +0000 2026",
+    "full_text": "RT @slcaputo: Veo mucho “periodista” escribiendo notas sobre una supuesta tensión o contradicción entre “redes sociales” y “política/territ…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129764168039293308",
+    "created_at": "Mon Dec 07 02:25:21 +0000 2026",
+    "full_text": "RT @lilialemoine: Hay que prestar atención a los \"amigos\" de Bindi en la justicia... lo que le hicieron a Laura Baez es un ESCÁNDALO.\n\nComo…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129764149991219495",
+    "created_at": "Mon Dec 07 02:25:17 +0000 2026",
+    "full_text": "RT @RoblesGiselleL: @lilialemoine LILIA, Te faltó agregar que acusa  al presidente Javier Milei, de dar órdenes para desacreditar las notas…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129763964137431138",
+    "created_at": "Mon Dec 07 02:24:32 +0000 2026",
+    "full_text": "RT @DiegoJRecalde: Las ventas online pasaron de 34 billones en el 2025 a 40 billones en el 2026.\nSubieron un 18 %.\nPero los perionistas dic…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129763919392637079",
+    "created_at": "Mon Dec 07 02:24:22 +0000 2026",
+    "full_text": "RT @tonyaracre: Brasil tiene un mercado interno “cautivo” de más de 200M de personas más otro tanto del resto de LATAM. Le  conviene un Mer…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129763811452182982",
+    "created_at": "Mon Dec 07 02:23:56 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷🇺🇸 | PABLO QUIRNO HUMILLÓ Y DESMINTIÓ A MARÍA O'DONNELL SOBRE EL ACUERDO COMERCIAL CON ESTADOS UNIDOS: \"Un poco más…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129763778367570017",
+    "created_at": "Mon Dec 07 02:23:48 +0000 2026",
+    "full_text": "RT @juanfloreschaar: Un español se viene a vivir a la Argentina de Milei. Hasta hace unos años los argentinos se iban a España. Argentina a…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129763734612574390",
+    "created_at": "Mon Dec 07 02:23:38 +0000 2026",
+    "full_text": "RT @gabimunozlla: Somos la generación que está haciendo historia junto a @JMilei \nEl futuro es liberal y el camino hacia el 2027 ya empezó.…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129763675619705265",
+    "created_at": "Mon Dec 07 02:23:24 +0000 2026",
+    "full_text": "PROFESIONALES DE UNA CASA DE ESTUDIOS PRESTIGIOSA NO DEBEN PERMITIR SER QUE SEA ENSUCIADA POR UN DELINCUENTE.",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2129762601265508840",
+    "created_at": "Mon Dec 07 02:19:07 +0000 2026",
+    "full_text": "MASTERCLASS",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2129762458487161180",
+    "created_at": "Mon Dec 07 02:18:33 +0000 2026",
+    "full_text": "RT @lanacionmas: 💬 \"La táctica del kirchnerismo es comparar la Argentina de Milei con una de fantasía, que no existe\"\n\nAgustín Laje sostuvo…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129762313829826790",
+    "created_at": "Mon Dec 07 02:17:59 +0000 2026",
+    "full_text": "RT @liendovictoria: ningún argentino, por más kukafacho que sea (pienso en Pichot), debería ahorrase este video. tengan huevos y escuchen a…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129762260314673176",
+    "created_at": "Mon Dec 07 02:17:46 +0000 2026",
+    "full_text": "RT @javierlanari: Destinos colmados. Ocupación hotelera al tope. Postales de pleno enero a principios de diciembre (con dos findes XXL por…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129762208456261719",
+    "created_at": "Mon Dec 07 02:17:34 +0000 2026",
+    "full_text": "RT @indignadoxd: Pettovello prendió fuego todo al explicar cómo los kukardos rompieron todo con el sistema de planes sociales. Según la min…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129762180471906462",
+    "created_at": "Mon Dec 07 02:17:27 +0000 2026",
+    "full_text": "RT @JoseLuisDazaAR: Exhibicionismo: hay gente que le gusta exhibir en público sus limitaciones cerebrales.\n\nQue manera de mentir y la prens…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129762124943532321",
+    "created_at": "Mon Dec 07 02:17:14 +0000 2026",
+    "full_text": "RT @pellifederico: #YoLoVuelvoAVotar",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129762067565453413",
+    "created_at": "Mon Dec 07 02:17:00 +0000 2026",
+    "full_text": "RT @xestadominimo: \"El único que puede generar riqueza en este país y en el mundo entero es el empresario, no el político. El político no s…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129762019930738807",
+    "created_at": "Mon Dec 07 02:16:49 +0000 2026",
+    "full_text": "RT @Argenpoirot: Pasaron años y años, pero jamas nadie se detuvo a explicar al pueblo como funciona la ayuda social. Arreglar todos los pla…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129761827391246707",
+    "created_at": "Mon Dec 07 02:16:03 +0000 2026",
+    "full_text": "RT @altashanta: Mamita querida, la cantidad de hospitales que se podrían hacer con toda esta guita en pauta que recibe Futurock de parte de…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129761797745856774",
+    "created_at": "Mon Dec 07 02:15:56 +0000 2026",
+    "full_text": "RT @fargosi: Escuchen esto de Tomás Dente: https://t.co/HD7oaR3QOM",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129761782583497140",
+    "created_at": "Mon Dec 07 02:15:52 +0000 2026",
+    "full_text": "RT @LRadolovichh: Esta foto será histórica 💜 https://t.co/kxlwh3aBe9",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129761666938073303",
+    "created_at": "Mon Dec 07 02:15:25 +0000 2026",
+    "full_text": "RT @AdrianRavier: @AgustinLaje participará de nuestra Escuela de Formación Política en La Pampa. Nos recordará lo importante que es la Bata…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129761635388531132",
+    "created_at": "Mon Dec 07 02:15:17 +0000 2026",
+    "full_text": "RT @pike_capit3704: Casi 600 palos verdes cobró esta delirante a la que no ve nadie.\n\nMientras tanto, las rutas de la provincia totalmente…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129761595861446819",
+    "created_at": "Mon Dec 07 02:15:08 +0000 2026",
+    "full_text": "RT @ImpuestosyE: 🇦🇷 FINDE XL: AEROPARQUE LLENO Y TURISMO A PLENO EN LA ARGENTINA DE MILEI\n\nMiles de argentinos salieron a recorrer el país.…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129761567566639265",
+    "created_at": "Mon Dec 07 02:15:01 +0000 2026",
+    "full_text": "RT @luisrodriguezrm: C5N  recibió $4.286 millones en pauta ✉️ de la provincia. Ahora queda claro porque el degenerado de Duggan cambió de p…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2129749322115801592",
+    "created_at": "Mon Dec 07 01:26:21 +0000 2026",
+    "full_text": "RT @MartinGRozada: Porque no explica cual es la población de referencia para calcular la CBA? Se determina con la estructura de la ENGHo 20…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
     "id": "2129698729816891703",
     "created_at": "Sun Dec 06 22:05:19 +0000 2026",
     "full_text": "RT @Santiago_Oria: FENOMENO BARRIAL https://t.co/ifZxZelfob",
