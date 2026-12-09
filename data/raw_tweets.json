@@ -1,5 +1,551 @@
 [
   {
+    "id": "2130690153475711228",
+    "created_at": "Wed Dec 09 15:44:53 +0000 2026",
+    "full_text": "RT @ManuScrimizzi: Al mentir sobre el dato de Pobreza, la UCA, logró bajar al mismo nivel que @diegobranca o Nelson Castro. Prestigio destr…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130690058189521128",
+    "created_at": "Wed Dec 09 15:44:30 +0000 2026",
+    "full_text": "RT @usdtermo: Hoy https://t.co/BN5ZKysijo",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130689625052078312",
+    "created_at": "Wed Dec 09 15:42:47 +0000 2026",
+    "full_text": "RT @ekammerath: Muy interesante lo de @liendovictoria acá:",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130689473939706061",
+    "created_at": "Wed Dec 09 15:42:11 +0000 2026",
+    "full_text": "RT @mediceneljefe: El pasado no vuelve más y los jóvenes lo saben. VLLC!!! @JMilei https://t.co/YMErNgjHa1",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130689429802979731",
+    "created_at": "Wed Dec 09 15:42:01 +0000 2026",
+    "full_text": "RT @casigol66: Si queres saber para dónde va el país simplemente tenés que escuchar las entrevistas y discursos de Milei.\n\nNo son discursos…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130689086314643841",
+    "created_at": "Wed Dec 09 15:40:39 +0000 2026",
+    "full_text": "RT @fargosi: E x a c t o",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130688824522998112",
+    "created_at": "Wed Dec 09 15:39:36 +0000 2026",
+    "full_text": "RT @AleCiroAlvarez: Excelente explicación de cómo el #IndecDeSalvia se aparta del método científico y se convierte en una mera estrategia d…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130686001546703190",
+    "created_at": "Wed Dec 09 15:28:23 +0000 2026",
+    "full_text": "EXPONIENDO AL DELINCUENTE\nTendrá que explicar la UKA por qué le avala estas maniobras políticas a un delincuente... son cómplices y/o están ocultando a alguien?\n\nPD: podrían auditar a qué fundaciones contrataba Salvia y si él estaba del otro lado del mostrador...",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2130684491718934877",
+    "created_at": "Wed Dec 09 15:22:23 +0000 2026",
+    "full_text": "RT @lanacionmas: 💬 \"Lo de Salvia genera más odio\"\n\nLa senadora provincial de LLA Florencia Arietto cuestionó al titular del Observatorio de…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130684320213844474",
+    "created_at": "Wed Dec 09 15:21:42 +0000 2026",
+    "full_text": "RT @patoenero: Agustín Salvia.\n\nChanta. Mentiroso. \n\nFin. https://t.co/OqeBbV0Ibu",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130681115702636974",
+    "created_at": "Wed Dec 09 15:08:58 +0000 2026",
+    "full_text": "RT @JMilei: UCA o KUKA\nDice el refrán popular \"hay que darle al chancho hasta que aparezca el dueño\". El ERROR es grosero y la manipulación…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130681030273081632",
+    "created_at": "Wed Dec 09 15:08:38 +0000 2026",
+    "full_text": "RT @DiegoMac227: Tremenda MASTERCLASS del profesor Juan Carlos de Pablo que explica al detalle por que el informe de la UCA (K- UCA) es tru…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130680736210461160",
+    "created_at": "Wed Dec 09 15:07:28 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷 | JUAN CARLOS DE PABLO DESTRUYÓ EL INFORME DE LA UCA SOBRE LA POBREZA: \"Vos querés cambiar la metodología, cambial…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130673418261402057",
+    "created_at": "Wed Dec 09 14:38:23 +0000 2026",
+    "full_text": "RT @pabloquirno: TMAP 🇦🇷🇦🇷🇦🇷",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130673404571160699",
+    "created_at": "Wed Dec 09 14:38:20 +0000 2026",
+    "full_text": "RT @LeofaccoTweet: Nella prospettiva liberale di Milei lo Stato deve solo garantire le condizioni affinché ogni individuo possa perseguire…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130673389920555042",
+    "created_at": "Wed Dec 09 14:38:16 +0000 2026",
+    "full_text": "RT @LuisCaputoAR: Excelente reunión junto al subsecretario de Relaciones Financieras Internacionales, Martín Tolivia, con Luciana Botafogo,…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130673323092640023",
+    "created_at": "Wed Dec 09 14:38:00 +0000 2026",
+    "full_text": "RT @Felii_N: Brillante el profe.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130673307733143604",
+    "created_at": "Wed Dec 09 14:37:57 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷 | EXPUESTO: AGUSTÍN SALVIA HABÍA SIDO PROFESOR DE LA ESCUELA PERONISTA DE LA CGT\n\nEn medio de la polémica por los…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130673214070153507",
+    "created_at": "Wed Dec 09 14:37:34 +0000 2026",
+    "full_text": "RT @agarra_pala: 🌶️ LAJE Y TODA SU MESA PRENDIERON FUEGO A SALVIA POR EL PAPELÓN TOTAL POR SU FORMA BERRETA DE MEDIR LA POBREZA\n\n🔥 \"Cambias…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130672776717455598",
+    "created_at": "Wed Dec 09 14:35:50 +0000 2026",
+    "full_text": "RT @LucatCopatBeyer: Este periodismo ya no sabe leer el mundo que los jóvenes están construyendo. Y, en lugar de intentar comprenderlo, lo…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130672526380421405",
+    "created_at": "Wed Dec 09 14:34:50 +0000 2026",
+    "full_text": "RT @TraductorTeAma: 🚨🇦🇷🇺🇸| JAJAJJA EL FORO DEL PERIODISMO ARGENTINO @FOPEA llora en su balance contable anual de que @realDonaldTrump les c…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130672350953603238",
+    "created_at": "Wed Dec 09 14:34:09 +0000 2026",
+    "full_text": "RT @vikingo_liberal: Mañana es un día histórico para Argentina, el presidente @JMilei asiste al Banco Central de la República Argentina, pa…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130672148855308599",
+    "created_at": "Wed Dec 09 14:33:20 +0000 2026",
+    "full_text": "RT @ziberiaI: Nos vemos hoy en la Pirámide de Mayo",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130671802783318412",
+    "created_at": "Wed Dec 09 14:31:58 +0000 2026",
+    "full_text": "RT @gusty_natasha: La juventud es liberal 💜🗽🇦🇷",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130671418572406819",
+    "created_at": "Wed Dec 09 14:30:26 +0000 2026",
+    "full_text": "RT @EconomiaMises: “La lucha intelectual a favor de la libertad y en contra del estatismo debe ser una prioridad para todo defensor de la h…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130671354118554084",
+    "created_at": "Wed Dec 09 14:30:11 +0000 2026",
+    "full_text": "RT @contrarelatoarg: El documentalista presidencial, Santiago Oria, dialogó con Damián Domínguez en “Afueran Stream” y destacó el entusiasm…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130671312141946967",
+    "created_at": "Wed Dec 09 14:30:01 +0000 2026",
+    "full_text": "RT @InMilei: Las Fuerzas del Cielo (The Forces of Heaven) join President Milei at the Central Bank today to mark the new Organic Charter.…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130671238708170884",
+    "created_at": "Wed Dec 09 14:29:43 +0000 2026",
+    "full_text": "RT @agarra_pala: MILEI APUNTÓ CONTRA LA TRAIDORA PAGANO Y SE DESATÓ UN ESCÁNDALO POLÍTICO\n@JMilei @LuisGasulla @majulluis https://t.co/9xKt…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130670902090092886",
+    "created_at": "Wed Dec 09 14:28:23 +0000 2026",
+    "full_text": "DELINCUENTE DESENMASCARADO",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2130670646539538684",
+    "created_at": "Wed Dec 09 14:27:22 +0000 2026",
+    "full_text": "RT @Fran_Casaretto_: Antonio Laje le dedicó unas lindas palabras a la polémica medición de la UCA: \n\n“Con Macri también cambiaron la metodo…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130666455641239779",
+    "created_at": "Wed Dec 09 14:10:43 +0000 2026",
+    "full_text": "RT @Libertherians: Milei y Musk congeniaron al toque. @Santiago_Oria cuenta cómo Milei se gana a los líderes del mundo. 🦁 https://t.co/4fz1…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130666276552937658",
+    "created_at": "Wed Dec 09 14:10:00 +0000 2026",
+    "full_text": "RT @fargosi: Juan Carlos de Pablo lo dice -como siempre- bien claro.\n https://t.co/httLxEcHtM",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130666264074789001",
+    "created_at": "Wed Dec 09 14:09:57 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷 | URGENTE — FEINMANN EXPUSO QUE AGUSTÍN SALVIA DE LA UCA PODRÍA HABER FALSEADO SU DOCTORADO\n\nEl periodista Eduardo…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130666178150346759",
+    "created_at": "Wed Dec 09 14:09:37 +0000 2026",
+    "full_text": "RT @AlejRozitchner: Gran decepción este periodista a quien en otra época creí serio. La nota que le hizo a Milei demuestra ignorancia, inse…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130666049158758893",
+    "created_at": "Wed Dec 09 14:09:06 +0000 2026",
+    "full_text": "RT @GordoDan_: Espectacular punto del profe De Pablo con respecto a la medición de la UKA: \n\nSi la UCA/Salvia cambia o ajusta la metodologí…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130653315864141951",
+    "created_at": "Wed Dec 09 13:18:30 +0000 2026",
+    "full_text": "RT @JMilei: MASTERCLASS DEL PROFE\nEn la nota deja en claro la precariedad técnica del informe y lo poco serio de la presentación de los dat…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130648118144172043",
+    "created_at": "Wed Dec 09 12:57:51 +0000 2026",
+    "full_text": "RT @DiegoMac227: Casi un millón de dolares que Kicillof le ha quitado a los mas pobres para dárselo a esta \"periodista\".\nNo existe Kirchner…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130648080299053277",
+    "created_at": "Wed Dec 09 12:57:42 +0000 2026",
+    "full_text": "RT @LoboArgy: Tiene razón @pabloquirno cuando dice que Milei defiende los intereses de Argentina frente a Brasil. 👇🇦🇷",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130648042063732785",
+    "created_at": "Wed Dec 09 12:57:33 +0000 2026",
+    "full_text": "RT @indignadoxd: Nelson Castro aseguró al aire que Argentina no tiene ninguna posibilidad de recuperar las Islas Malvinas. Una cosa es reco…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130647994705780797",
+    "created_at": "Wed Dec 09 12:57:22 +0000 2026",
+    "full_text": "RT @ElPeye80001: No hay más contenido periodístico. Querés escuchar o ver un programa y de LO ÚNICO que HABLAN es de si Milei insulta o no.…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130647891425300493",
+    "created_at": "Wed Dec 09 12:56:57 +0000 2026",
+    "full_text": "RT @TraductorTeAma: 🚨🇬🇧👑| ALERTA DE OPERADOR.\n\nSE LE INFORMA A LA AUDIENCIA QUE NELSON CASTRO ES MIEMBRO DE @FOPEA y FOPEA ES FINANCIADO PO…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130647796789154048",
+    "created_at": "Wed Dec 09 12:56:34 +0000 2026",
+    "full_text": "RT @FerIglesias: Cómo la vas a creer a Salvia? https://t.co/SSuxOumfKP",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130647471579685208",
+    "created_at": "Wed Dec 09 12:55:17 +0000 2026",
+    "full_text": "DESENMASCARANDO FARSANTES\nDejando en evidencia a la UKA y a los periodistas corruptos que ocultan o muestran noticias según quien les llena el bolsillo/sobre...\nUna nueva Argentina despierta...\nCIAO!",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2130646979185131786",
+    "created_at": "Wed Dec 09 12:53:20 +0000 2026",
+    "full_text": "RT @dlaje1: En Argentina existe el PERONISMO BLUE, es el que se presenta como \"independiente\" y se indigna cuando le preguntan si juega par…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130646664117383263",
+    "created_at": "Wed Dec 09 12:52:04 +0000 2026",
+    "full_text": "RT @lanacionmas: 🔵 Milei apuntó contra el Observatorio de la UCA y calificó de \"farsante e incompetente\" a su titular, Agustín Salvia\n\nEl P…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130646492587192635",
+    "created_at": "Wed Dec 09 12:51:23 +0000 2026",
+    "full_text": "RT @gusty_natasha: \"Yo creo que el año que viene es el año mas importante de nuestras vidas porque realmente se va a ratificar si todo esto…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130646196205105410",
+    "created_at": "Wed Dec 09 12:50:13 +0000 2026",
+    "full_text": "RT @aetchebarne: Hay que llevar escoba para terminar de barrer... https://t.co/UVevSlqFXb",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130646165544673319",
+    "created_at": "Wed Dec 09 12:50:06 +0000 2026",
+    "full_text": "RT @agustinromm: El Presidente nuevamente nos ha convocado para acompañarlo mañana en el Banco Central. \n\nNOS VEMOS EN PLAZA DE MAYO A LAS…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130646142568329419",
+    "created_at": "Wed Dec 09 12:50:00 +0000 2026",
+    "full_text": "MAGA!",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2130646118463648007",
+    "created_at": "Wed Dec 09 12:49:54 +0000 2026",
+    "full_text": "RT @MinEconomia_Ar: Tras 33 años de decadencia, el Gobierno Nacional llama a licitación pública para transformar de fondo la Terminal de Óm…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130646081323024484",
+    "created_at": "Wed Dec 09 12:49:45 +0000 2026",
+    "full_text": "RT @EconomiaMises: “La propiedad privada, pilar fundamental del capitalismo, es la base del sistema de precios que hace posible el cálculo…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130646046879498698",
+    "created_at": "Wed Dec 09 12:49:37 +0000 2026",
+    "full_text": "RT @indignadoxd: Ufff, Feinmann lanzó un misil en A24. Tras los dichos de Milei, puso bajo la lupa las credenciales académicas de Agustín S…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130645849566806089",
+    "created_at": "Wed Dec 09 12:48:50 +0000 2026",
+    "full_text": "RT @JMilei: DEJEMOS ATRÁS AL PASADO\nMAGA!",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130645797230276681",
+    "created_at": "Wed Dec 09 12:48:38 +0000 2026",
+    "full_text": "RT @FlavioArenales: 🇦🇷EL FUTURO ES EN LIBERTAD 🇦🇷\nEL PASADO YA CONOCEMOS.@JMilei https://t.co/z3Aa72ovfm",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130645755757047875",
+    "created_at": "Wed Dec 09 12:48:28 +0000 2026",
+    "full_text": "RT @leocifelli: Otro día histórico de una Presidencia histórica @JMilei @KarinaMileiOk 💪🏽🇦🇷💜 VLLC! https://t.co/OTSlCfLCjw",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130645678401437928",
+    "created_at": "Wed Dec 09 12:48:09 +0000 2026",
+    "full_text": "TOMAR NOTA.",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2130645638081548720",
+    "created_at": "Wed Dec 09 12:48:00 +0000 2026",
+    "full_text": "RT @ldacos1: Escándalo en la UCA por la pobreza 🔥\n\nEl Observatorio de la Deuda Social, que dirige Agustín Salvia, informó un 43,4% de pobre…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130645368543006926",
+    "created_at": "Wed Dec 09 12:46:55 +0000 2026",
+    "full_text": "RT @MateconMote: \"Periodista\" operadora kirchnerista Mengolini vive de tus impuestos https://t.co/ufoZW2jtS9",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130645342311915837",
+    "created_at": "Wed Dec 09 12:46:49 +0000 2026",
+    "full_text": "RT @JMileiInstitut: Eine Woche her und wir stecken mitten in den Planungen, einige der Dinge umzusetzen, die wir vor Ort besprochen haben.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130645301635514644",
+    "created_at": "Wed Dec 09 12:46:40 +0000 2026",
+    "full_text": "MASTERCLASS",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2130645101504303197",
+    "created_at": "Wed Dec 09 12:45:52 +0000 2026",
+    "full_text": "RT @Libertherians: De un lado, Milei, La Libertad Avanza y los argentinos de bien. Del otro, el viejo sistema. @Santiago_Oria lo explica. 🦁…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130644762776490318",
+    "created_at": "Wed Dec 09 12:44:31 +0000 2026",
+    "full_text": "RT @elduckpost: 🇦🇷 | URGENTE: Según Eduardo Feinmann, Agustín Salvia no tendría ningún título de doctorado y también habría falseado inform…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130644723467473263",
+    "created_at": "Wed Dec 09 12:44:22 +0000 2026",
+    "full_text": "RT @juandemariana: ♟️ Todos tenemos planes. El problema comienza cuando alguien pretende imponer el suyo sobre el de todos los demás.\n\nLudw…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130644624125378895",
+    "created_at": "Wed Dec 09 12:43:58 +0000 2026",
+    "full_text": "RT @istMilei: Nella prospettiva liberale di Milei lo Stato deve solo garantire le condizioni affinché ogni individuo possa perseguire liber…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130644308273344632",
+    "created_at": "Wed Dec 09 12:42:43 +0000 2026",
+    "full_text": "PARECE QUE QUEDÓ EN EVIDENCIA EL LUCAS ADAMS DEL PERIODISMO.\n\nTratados internacionales: ¿qué implica su jerarquía constitucional? - Infobae https://t.co/73EWvvEePT",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2130641194921218052",
+    "created_at": "Wed Dec 09 12:30:20 +0000 2026",
+    "full_text": "RT @lilialemoine: A ningún político le han exigido tanto como a  @JMilei ... y es el que cumple con todo lo que promete.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130638816947978404",
+    "created_at": "Wed Dec 09 12:20:53 +0000 2026",
+    "full_text": "MASTERCLASS DEL PROFE\nEn la nota deja en claro la precariedad técnica del informe y lo poco serio de la presentación de los datos.\n\nEsto empuja a la UCA/UKA a definir si cuida su prestigio o decide proteger al embustero manchando su trayectoria académica.\n\nSi la UKA decide pagar",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2130635264598950204",
+    "created_at": "Wed Dec 09 12:06:47 +0000 2026",
+    "full_text": "RT @agarra_pala: 📈 BRILLANTE RESPUESTA DEL PROFE JUAN CARLOS DE PABLO A LA UCA Y AGUSTIN SALVIA EN TN\n\n“PONÉ UNA ADVERTENCIA” @JMilei https…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130516180485935526",
+    "created_at": "Wed Dec 09 04:13:35 +0000 2026",
+    "full_text": "RT @FernandoMuro_ok: Mar del Plata, 8 de diciembre de 2026. https://t.co/wnaImBP0xm",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130515175371374705",
+    "created_at": "Wed Dec 09 04:09:35 +0000 2026",
+    "full_text": "RT @LRadolovichh: NO VOLVEREMOS AL PASADO! JM2027💜",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130514825453142324",
+    "created_at": "Wed Dec 09 04:08:12 +0000 2026",
+    "full_text": "RT @gusty_natasha: \"De este lado estamos Javier Milei, La Libertad Avanza y los argentinos de bien y del otro lado esta todo el viejo siste…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130514104704012662",
+    "created_at": "Wed Dec 09 04:05:20 +0000 2026",
+    "full_text": "RT @agarra_pala: 🌶️ MILEI PRENDIÓ FUEGO TODO Y COMPARTIÓ DOS VÍDEOS QUE HACEN LLORAR A LOS KUKAS\n\n🔥 Uno de Mar del Plata y otro de Misiones…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130514011674276298",
+    "created_at": "Wed Dec 09 04:04:58 +0000 2026",
+    "full_text": "RT @dlaje1: Gracias @JMilei por la buena onda ¡abrazo grande!!!!!",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130513278392504517",
+    "created_at": "Wed Dec 09 04:02:03 +0000 2026",
+    "full_text": "RT @AndresLeoneOk: Con esta juventud el futuro está asegurado.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130513086222110894",
+    "created_at": "Wed Dec 09 04:01:17 +0000 2026",
+    "full_text": "RT @empaladosok: BOMBAZO DE FEINMANN SOBRE AGUSTÍN SALVIA, EL CONICET Y LA UCA QUE ES UN VERDADERO ESCÁNDALO EN A24 🚨\n\n\"¿Es posible que se…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130512996405317667",
+    "created_at": "Wed Dec 09 04:00:56 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷 | Agustín Salvia, el director del Observatorio de la UCA cuestionado por la manipulación de las cifras de pobreza,…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130512729613926412",
+    "created_at": "Wed Dec 09 03:59:52 +0000 2026",
+    "full_text": "RT @elprofesorcaleb: Nelson Castro dijo al aire que Argentina no puede recuperar las Malvinas. Justo cuando el gobierno está impulsando una…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2130512669970972805",
+    "created_at": "Wed Dec 09 03:59:38 +0000 2026",
+    "full_text": "RT @dariogallo: LO QUE NADIE DICE DE SALVIA\n\nHay documentos firmados por él y declaraciones suyas donde afirma que su \"pronóstico\" parte de…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
     "id": "2130511899557024007",
     "created_at": "Wed Dec 09 03:56:34 +0000 2026",
     "full_text": "RT @MinCapHum_Ar: Comunicado oficial.\n\n@JMilei https://t.co/TOK9gTXjuw",
