@@ -1,5 +1,446 @@
 [
   {
+    "id": "2131463735155757166",
+    "created_at": "Fri Dec 11 18:58:49 +0000 2026",
+    "full_text": "RT @jackvlloyd: Javier Milei is a hero for stopping the debt spending cycle in Argentina!\n\nIncredible work!",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131463721868226972",
+    "created_at": "Fri Dec 11 18:58:46 +0000 2026",
+    "full_text": "RT @JBouttet: Pocos como @JMilei 🇦🇷",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131463644063867374",
+    "created_at": "Fri Dec 11 18:58:28 +0000 2026",
+    "full_text": "RT @MinCapHum_Ar: ¡Gracias, Mar del Plata! 🇦🇷\n\n@JMilei https://t.co/UYB1VUOI3K",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131463424995463466",
+    "created_at": "Fri Dec 11 18:57:35 +0000 2026",
+    "full_text": "RT @fedesturze: Por la Resolución 515/26, con firma de @PALavigne83, los autos autorizados a circular en EEUU quedan habilitados para ser c…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131463382075416868",
+    "created_at": "Fri Dec 11 18:57:25 +0000 2026",
+    "full_text": "RT @SPettovelloOK: ¡Gracias, Mar del Plata! 🇦🇷\n@JMilei https://t.co/hhCsuJbxSD",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131463315784122629",
+    "created_at": "Fri Dec 11 18:57:09 +0000 2026",
+    "full_text": "RT @lilialemoine: Y es por cosas como estas que uno quiere a los Milei... 🥰",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131463169050640717",
+    "created_at": "Fri Dec 11 18:56:34 +0000 2026",
+    "full_text": "RT @Santiago_Oria: periokuka: la gente se cansó de Milei 😤\n\nLa gente: https://t.co/ns1VmREHez",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131433654744227875",
+    "created_at": "Fri Dec 11 16:59:18 +0000 2026",
+    "full_text": "RT @elgordodata: ¿Por qué tantos medios odian a Milei? Mira quién les dejó de pagar. 🎤\nMilei cortó la pauta de Presidencia. Kicillof les di…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131433435604439315",
+    "created_at": "Fri Dec 11 16:58:25 +0000 2026",
+    "full_text": "RT @SPettovelloOK: Discurso del Presidente Javier Milei en la inauguración del Centro de Formación de Capital Humano - Unzué en Mar del Pla…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131433209816576128",
+    "created_at": "Fri Dec 11 16:57:31 +0000 2026",
+    "full_text": "RT @OPRArgentina: El Presidente Javier Milei inauguró, junto a la Secretaria General de la Presidencia, Karina Milei, y la Ministra Sandra…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131426538159579227",
+    "created_at": "Fri Dec 11 16:31:01 +0000 2026",
+    "full_text": "MIRÁ QUE NOVEDAD...",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2131426470077555001",
+    "created_at": "Fri Dec 11 16:30:45 +0000 2026",
+    "full_text": "RT @RespOficial_Arg: EL CELS ADMITE QUE MUCHAS PROTESTAS SON FINANCIADAS POR PAÍSES EXTRANJEROS Y DEFIENDE OTRA VEZ LOS INTERESES BRITÁNICO…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131426394127094019",
+    "created_at": "Fri Dec 11 16:30:27 +0000 2026",
+    "full_text": "RT @OPRArgentina: Discurso del Presidente Javier Milei en la inauguración del Centro de Formación de Capital Humano en Mar del Plata. https…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131426380692738248",
+    "created_at": "Fri Dec 11 16:30:23 +0000 2026",
+    "full_text": "RT @SantilanJuli223: Mar del Plata recibió a @JMilei @KarinaMileiOk el Gobierno Nacional está done Kichillof  más abandona: en el cuidado d…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131422227287453843",
+    "created_at": "Fri Dec 11 16:13:53 +0000 2026",
+    "full_text": "RT @ManuScrimizzi: Primera vuelta. Lo vengo diciendo hace un año...",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131422210447327462",
+    "created_at": "Fri Dec 11 16:13:49 +0000 2026",
+    "full_text": "RT @agarra_pala: 🌶️ MILEI SALIÓ A HABLAR DESPUÉS DE PETTOVELLO Y PRENDIÓ FUEGO A TODOS LOS KUKARDOS\n\n🔥 \"Pettovello agarró un fierro calient…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131422084391714849",
+    "created_at": "Fri Dec 11 16:13:19 +0000 2026",
+    "full_text": "RT @EconomiaMises: “El socialismo fracasará siempre porque carece de un sistema de precios que permita el cálculo económico.”\n\nLudwig von M…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421984990925200",
+    "created_at": "Fri Dec 11 16:12:55 +0000 2026",
+    "full_text": "RT @SecGralNacion: Vecinos de la ciudad de Mar del Plata se acercaron a saludar a la Secretaria General de la Presidencia, @KarinaMileiOk ,…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421947342749768",
+    "created_at": "Fri Dec 11 16:12:46 +0000 2026",
+    "full_text": "RT @RespOficial_Arg: El Presidente @JMilei afirma que esta ya no es la Argentina de mendigarle al político un plan para sobrevivir, sino la…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421933199663519",
+    "created_at": "Fri Dec 11 16:12:43 +0000 2026",
+    "full_text": "RT @RespOficial_Arg: El Presidente @JMilei denuncia que durante años el talento argentino fue desperdiciado por un modelo armado para privi…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421918960009297",
+    "created_at": "Fri Dec 11 16:12:40 +0000 2026",
+    "full_text": "RT @RespOficial_Arg: El Presidente @JMilei reafirma que no hay capacitación sin evaluación, porque es lo que permite saber si el conocimien…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421906515440010",
+    "created_at": "Fri Dec 11 16:12:37 +0000 2026",
+    "full_text": "RT @RespOficial_Arg: El Presidente @JMilei inaugura en el Asilo Unzué de Mar del Plata un nuevo Centro de Formación de Capital Humano, pens…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421860239646776",
+    "created_at": "Fri Dec 11 16:12:26 +0000 2026",
+    "full_text": "RT @AlejRozitchner: Llaman libertad de prensa a operar y mentir sin consecuencias. Entendieron mal.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421831861059941",
+    "created_at": "Fri Dec 11 16:12:19 +0000 2026",
+    "full_text": "RT @JoseLuisDazaAR: Haciendo lo más importante, @SPettovelloOK \n\nhttps://t.co/Fe8M8aELDX",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421803721421060",
+    "created_at": "Fri Dec 11 16:12:12 +0000 2026",
+    "full_text": "RT @fedesturze: UNIFICAMOS TRÁMITES PARA LA INSCRIPCIÓN DE SOCIEDADES. Antes, para crear una empresa tenías que ir a diferentes ventanillas…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421761539281146",
+    "created_at": "Fri Dec 11 16:12:02 +0000 2026",
+    "full_text": "RT @fedesturze: Bajada del Palo Oeste. Neuquén, República Argentina. Que tengan una linda mañana. VLLC! https://t.co/Ei56013XjN",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421714466656382",
+    "created_at": "Fri Dec 11 16:11:51 +0000 2026",
+    "full_text": "RT @LeonLibertari0: LA CULPA ES DE MILEI REMIX \n\nLa inflación bajó de 211% a 31%. La pobreza, de 57% a 32%. Superavit fiscal despues de 123…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421648821645449",
+    "created_at": "Fri Dec 11 16:11:35 +0000 2026",
+    "full_text": "RT @mediceneljefe: Uno de los videos del año, para una jornada que queda en la historia. Así se vivió el día en que @JMilei puso la defensa…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421601220432186",
+    "created_at": "Fri Dec 11 16:11:24 +0000 2026",
+    "full_text": "RT @ViejoLibertario: ¿Pero cómo? 🤔\n\nSi Marcelo Bonelli dijo que estaba reunida con García Cuerva?\n\n¿O será que el periodista miente?",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421540444967391",
+    "created_at": "Fri Dec 11 16:11:09 +0000 2026",
+    "full_text": "RT @PregoneroL: El señor feudal de La Rioja amenaza a uno de sus esclavos munipas con rajarlo de su conchabo y quitarle \"la casa que le dió…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421532542898474",
+    "created_at": "Fri Dec 11 16:11:07 +0000 2026",
+    "full_text": "RT @AlejRozitchner: Fuerte decepción genera la UCA en la ciudadanía.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421493321961864",
+    "created_at": "Fri Dec 11 16:10:58 +0000 2026",
+    "full_text": "RT @VivianaIsasi: La marca MILEI no tiene tope y puede incluso sorprender mucho más el año que viene. https://t.co/s2HJfaAa7e",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421383112430066",
+    "created_at": "Fri Dec 11 16:10:32 +0000 2026",
+    "full_text": "RT @usdtermo: Milei se puso a leer un discurso de KICILLOF, simplemente genio https://t.co/trfhMODX5f",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421232776057009",
+    "created_at": "Fri Dec 11 16:09:56 +0000 2026",
+    "full_text": "RT @javierlanari: Dicen que Milei hace \"terrorismo psicológico\" por exponer errores de un informe. Terrorismo psicológico es lo que le hici…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131421128266502325",
+    "created_at": "Fri Dec 11 16:09:31 +0000 2026",
+    "full_text": "RT @Jon_Hartley_: A joyous moment: @JMilei just tore down the plaque at Argentina's central bank (BCRA) showing the 2012 Kirchner-era *quad…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131420764892991973",
+    "created_at": "Fri Dec 11 16:08:04 +0000 2026",
+    "full_text": "RT @FerIglesias: Salvia: prestigio académico junto a Estela Carlotto y Tinelli, y a dos pasos de Baradell y uno de Ginés. #MesaDelHambre ht…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131420729493053807",
+    "created_at": "Fri Dec 11 16:07:56 +0000 2026",
+    "full_text": "RT @SPettovelloOK: Discurso de la ministra Sandra Pettovello en la inauguración del  Centro de Formación Capital Humano - Unzué en Mar del…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131413792718258638",
+    "created_at": "Fri Dec 11 15:40:22 +0000 2026",
+    "full_text": "EXTRAORDINARIO \nEsto no le gustará a los sicarios del micrófono. \nMAGA!",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2131413663982486001",
+    "created_at": "Fri Dec 11 15:39:51 +0000 2026",
+    "full_text": "RT @elgordodata: En campaña, a Milei le decían loco. Y él contestó: «La diferencia entre un loco y un genio es el éxito».\nTres años después…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131413370985161055",
+    "created_at": "Fri Dec 11 15:38:42 +0000 2026",
+    "full_text": "RT @joha_longo: Le pusieron el atril bajo techo. Pidió que lo bajaran a la lluvia, con la gente. Como no estar orgullosa de nuestro preside…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131413318246039646",
+    "created_at": "Fri Dec 11 15:38:29 +0000 2026",
+    "full_text": "RT @AndreaFreguia: No hizo lo que prometió, hizo más que eso ! Nos devolvió la esperanza de futuro a todos los Argentinos. \n@JMilei yo te v…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131413284104388734",
+    "created_at": "Fri Dec 11 15:38:21 +0000 2026",
+    "full_text": "RT @Felii_N: Lo nefasto y siniestro que es este chanta.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131413262424011177",
+    "created_at": "Fri Dec 11 15:38:16 +0000 2026",
+    "full_text": "RT @brivael: The future for all west",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131413166101766215",
+    "created_at": "Fri Dec 11 15:37:53 +0000 2026",
+    "full_text": "RT @mediceneljefe: Antes le pedían un plan a @SPettovelloOK, hoy le piden aprender un oficio. Ahí se ve el cambio del que habla @JMilei cua…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131413068802367898",
+    "created_at": "Fri Dec 11 15:37:29 +0000 2026",
+    "full_text": "RT @JMilei: VLLC! https://t.co/xXFfvtyuHj",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131412972022985049",
+    "created_at": "Fri Dec 11 15:37:06 +0000 2026",
+    "full_text": "RT @sonsimios: No sé si meremos el tipazo que tenemos de presidente  https://t.co/qRDvEoFfGX",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131404316606955694",
+    "created_at": "Fri Dec 11 15:02:43 +0000 2026",
+    "full_text": "RT @FerIglesias: Miren el gráfico. No hay altibajos. Hay \"alti\" peronistas y \"bajo\" mileista, que -como es inevitable- es irregular.\nSigan…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131404143872876650",
+    "created_at": "Fri Dec 11 15:02:02 +0000 2026",
+    "full_text": "RT @agarra_pala: 🌶️ NO PUEDE SER: CARNICERO MEGA BASADO ANUNCIÓ LA BAJA DE CORTES DE CARNE Y LOS KUKAS LO LLORAN\n\n🔥 La media res se MANTUVO…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131404043498971236",
+    "created_at": "Fri Dec 11 15:01:38 +0000 2026",
+    "full_text": "RT @FranFijap: EL MEJOR PRESIDENTE DE TODA LA HISTORIA DE LA HUMANIDAD",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131381552726639063",
+    "created_at": "Fri Dec 11 13:32:15 +0000 2026",
+    "full_text": "RT @GuillermoLabord: Esto es importantísimo: vamos a poder conocer los resultados de las evaluaciones educativas por colegio. Increíble q p…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131381510032736420",
+    "created_at": "Fri Dec 11 13:32:05 +0000 2026",
+    "full_text": "RT @laralogan: Bravo Javier.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131381415149260851",
+    "created_at": "Fri Dec 11 13:31:43 +0000 2026",
+    "full_text": "RT @ManuScrimizzi: Todos los zurdos son potenciales terroristas. No les interesa cargarse a un Presidente con tal de tomar el poder. Eso es…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131381144297906620",
+    "created_at": "Fri Dec 11 13:30:38 +0000 2026",
+    "full_text": "RT @DenisPayre: La popularité du Ministre Argentin de l’Economie est juste bluffante et en dit long sur les réformes engagées et leur succè…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131381090212340070",
+    "created_at": "Fri Dec 11 13:30:25 +0000 2026",
+    "full_text": "RT @HospGarrahan: MÁS CAMAS NUEVAS EN EL GARRAHAN\n\nCon esta entrega de 30 camas, ya son 340 las renovadas en 2026. Las nuevas unidades esta…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131381063322587618",
+    "created_at": "Fri Dec 11 13:30:19 +0000 2026",
+    "full_text": "RT @lcvelez: Esto es tremendamente significativo: Milei cambia la misión del Banco Central y la limita únicamente a preservar el valor del…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131381002475823539",
+    "created_at": "Fri Dec 11 13:30:04 +0000 2026",
+    "full_text": "RT @SilvanaGiudici: Un gran avance. Todo lo que signifique medir, evaluar y poder comprender el impacto de las políticas públicas, sobre to…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131377478933303764",
+    "created_at": "Fri Dec 11 13:16:04 +0000 2026",
+    "full_text": "VLLC! https://t.co/xXFfvtyuHj",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2131377196111433944",
+    "created_at": "Fri Dec 11 13:14:57 +0000 2026",
+    "full_text": "RT @gustav0cardenas: El aura con que se maneja Javier Milei @JMilei es impresionante.\n\nNada más verlo dan ganas de ir a votarlo. https://t.…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131377141270884449",
+    "created_at": "Fri Dec 11 13:14:44 +0000 2026",
+    "full_text": "RT @FerIglesias: Queda claro, pues, qué es la UCA y a quiénes responde. Tomemos nota.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131377067669217590",
+    "created_at": "Fri Dec 11 13:14:26 +0000 2026",
+    "full_text": "FENÓMENO BARRIAL. \nVLLC! https://t.co/PAcmV7LJHB",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2131354698149978265",
+    "created_at": "Fri Dec 11 11:45:33 +0000 2026",
+    "full_text": "RT @PaoEdith05: Parece una pavada, pero el significado es inmenso https://t.co/5BKr3nS5xU",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131354587630027196",
+    "created_at": "Fri Dec 11 11:45:07 +0000 2026",
+    "full_text": "RT @Santiago_Oria: FENÓMENO BARRIAL",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131353664836997217",
+    "created_at": "Fri Dec 11 11:41:26 +0000 2026",
+    "full_text": "RT @JEFETRADES: Imagine if Trump talked like this https://t.co/A0F2yqYUR9",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
     "id": "2131265873868476622",
     "created_at": "Fri Dec 11 05:52:35 +0000 2026",
     "full_text": "RT @jmilei_english: Old charter, OUT! Now, the Central Bank's only mission is to preserve the value of the currency.\n\nLONG LIVE FREEDOM, DA…",
