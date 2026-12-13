@@ -1,5 +1,145 @@
 [
   {
+    "id": "2131900078549795261",
+    "created_at": "Sat Dec 12 23:52:42 +0000 2026",
+    "full_text": "EXTRAORDINARIO \nLo del periodista es violencia pasiva.\nCIAO!",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2131899936430055692",
+    "created_at": "Sat Dec 12 23:52:08 +0000 2026",
+    "full_text": "RT @dariogallo: El ex peluquero de CFK esclarece con sus entrevistas. La claridad conceptual de la trabajadora nos salvia. https://t.co/Vqv…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131899250921402674",
+    "created_at": "Sat Dec 12 23:49:24 +0000 2026",
+    "full_text": "RT @ziberiaI: Es increíble que cada cosa gobernada, organizada o gestionada por los kukas sale mal. Siempre mal.  https://t.co/TBJeN1TgrU",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131899051561939412",
+    "created_at": "Sat Dec 12 23:48:37 +0000 2026",
+    "full_text": "RT @fedesturze: Otra aerolínea? Esta capacidad emprendedora era con lo soñábamos con el Presidente @JMilei cuando salió el DNU 70/23. Regio…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131899016254292044",
+    "created_at": "Sat Dec 12 23:48:28 +0000 2026",
+    "full_text": "RT @Azabacheonline: ME ENCANTA!!!👇",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131898966350471435",
+    "created_at": "Sat Dec 12 23:48:17 +0000 2026",
+    "full_text": "RT @ABDELAESPRIELLA: Gracias querido presidente @JMilei por sus palabras, su amistad y su solidaridad con Colombia. Comparto con usted la f…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131898828177490409",
+    "created_at": "Sat Dec 12 23:47:44 +0000 2026",
+    "full_text": "RT @AP4Liberty: Javier Milei went from a success in Argentina, to a global phenomenon. His success has bled over even I to our country, whe…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131898738067042362",
+    "created_at": "Sat Dec 12 23:47:22 +0000 2026",
+    "full_text": "RT @elprofesorcaleb: ¿Quién gobierna PBA? \nEl peronismo. \n¿Quién no hace obras? \nEl peronismo. \n¿Quién sube impuestos? \nEl peronismo. \n¿Qui…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131898689782469103",
+    "created_at": "Sat Dec 12 23:47:11 +0000 2026",
+    "full_text": "RT @AleCiroAlvarez: Supongo que esto provocará que los periodistas pidan disculpas por las barbaridades que dijeron... \nIngenuo yo!",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131898400899576292",
+    "created_at": "Sat Dec 12 23:46:02 +0000 2026",
+    "full_text": "RT @ViejoLibertario: Che @Kicillofok \nCon la pauta que pagás,\nen la prensa rige una ley:\ncuanto peor gobernás,\n¡más culpa tiene @JMilei! ht…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131898312060023137",
+    "created_at": "Sat Dec 12 23:45:41 +0000 2026",
+    "full_text": "RT @Mileistesfr: France needs a Javier Milei",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131898285749137885",
+    "created_at": "Sat Dec 12 23:45:34 +0000 2026",
+    "full_text": "RT @LeoGimenezL: ¡CÓRDOBA ES UNA FIESTA! 🦁💜 https://t.co/nnlpuL4acC",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131898221312311500",
+    "created_at": "Sat Dec 12 23:45:19 +0000 2026",
+    "full_text": "RT @QuotesforGoal: \"El estado no produce riqueza, la destruye. Solo los individuos crean riqueza y prosperidad en la sociedad\"\n\nAdam Smith…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131898152894816508",
+    "created_at": "Sat Dec 12 23:45:03 +0000 2026",
+    "full_text": "RT @EconomiaMises: “La inflación nunca es un desastre natural inevitable; siempre es el resultado de la debilidad o la ignorancia de quiene…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131898089694724508",
+    "created_at": "Sat Dec 12 23:44:47 +0000 2026",
+    "full_text": "RT @micolpontiero: Cuando pasó lo de LIBRA todos al unísono salieron a difamar y afirmar cosas que después terminaron siendo falsas, y dese…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131897897042186559",
+    "created_at": "Sat Dec 12 23:44:02 +0000 2026",
+    "full_text": "RT @carmenAlvarezR: ¡CÓRDOBA SERÁ GRANDE OTRA VEZ! 💜🦁 https://t.co/Lp7VZZqeNt",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131897865022693811",
+    "created_at": "Sat Dec 12 23:43:54 +0000 2026",
+    "full_text": "RT @martinvars: You know what I like about the right? That it celebrates human progress and achievements. This from the minister of deregul…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131897830461579475",
+    "created_at": "Sat Dec 12 23:43:46 +0000 2026",
+    "full_text": "RT @fedesturze: Seguridad vial. Está tecnología tiene la capacidad de eliminar el 100% de las muertes en nuestras rutas, una de las asignat…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131891971383832835",
+    "created_at": "Sat Dec 12 23:20:29 +0000 2026",
+    "full_text": "RT @Santiago_Oria: LA ARQUITECTA. ABSOLUTAMENTE IMPRESIONANTE LA CANTIDAD DE GENTE. EL EJERCITO PARA ROMPERLA EN 2027. VLLC…!!! https://t.c…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2131891943416197617",
+    "created_at": "Sat Dec 12 23:20:22 +0000 2026",
+    "full_text": "RT @DiPace4: 📊 Dato histórico: Con 1.097 días consecutivos, Santiago Bausili (BCRA) y Luis Caputo (Economía) entraron al selecto grupo de l…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
     "id": "2131794857999958358",
     "created_at": "Sat Dec 12 16:54:35 +0000 2026",
     "full_text": "RT @javierlanari: Final del tercer año de mandato de Milei. Sin mayoría. Sin gobernadores propios. Sin aparato. Y con más gobernabilidad qu…",
