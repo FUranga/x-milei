@@ -1,5 +1,467 @@
 [
   {
+    "id": "2136940376804266389",
+    "created_at": "Sat Dec 26 21:41:02 +0000 2026",
+    "full_text": "RT @TommyShelby_30: DONALD TRUMP LIBERARÁ CUBA https://t.co/ovaJPVogjx",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136940075413897718",
+    "created_at": "Sat Dec 26 21:39:51 +0000 2026",
+    "full_text": "RT @lucasllach: me acuerdo cuando el saber común era que para hacer cambios de fondo había que armar una mesa de consenso con los chorros d…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136916889712390583",
+    "created_at": "Sat Dec 26 20:07:43 +0000 2026",
+    "full_text": "RT @DiegoMac227: Si leen a cuentas que hasta hace poco se mostraban como las mas fervientes de LLA y apoyaban a Milei haciendo videos y can…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136916807495610746",
+    "created_at": "Sat Dec 26 20:07:23 +0000 2026",
+    "full_text": "RT @AguanteElJavo: Primero los datos dijo el gran Milton!!",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136916703422435740",
+    "created_at": "Sat Dec 26 20:06:58 +0000 2026",
+    "full_text": "RT @agarra_pala: 🌶️ EL DÍA EN EL QUE MILEI LA ROMPIÓ ABSOLUTAMENTE TODA Y LLAMÓ A TODOS LOS ARGENTINOS PARA HACER EL PAÍS GRANDE NUEVAMENTE…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136916625412518313",
+    "created_at": "Sat Dec 26 20:06:40 +0000 2026",
+    "full_text": "RT @labatalla26: 🟨⬛️ Hay que ver “El manantial” por lo menos una vez al año. Uno de los mejores discursos ancap de la historia del cine. 👏🏻…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136915563834155208",
+    "created_at": "Sat Dec 26 20:02:27 +0000 2026",
+    "full_text": "RT @Adi13: Aww, I’m  happy! President Milei retweeted me! ❤️\n\nFelíz Navidad, Javier! Muchas Bendiciones para el Nuevo Año!",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136915268949401749",
+    "created_at": "Sat Dec 26 20:01:16 +0000 2026",
+    "full_text": "RT @pulpoliberal: TIPAZO @JMilei.\n\n\"ENTONCES VOLVÉ\". AJAJAJAJAJA",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136914931832287674",
+    "created_at": "Sat Dec 26 19:59:56 +0000 2026",
+    "full_text": "RT @lucabassua: Le daban dos meses en diciembre de 2023 y ya superó los 1.000 días. Toto Caputo es el ministro de Economía con más permanen…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136914689745363104",
+    "created_at": "Sat Dec 26 19:58:58 +0000 2026",
+    "full_text": "RT @DiegoMac227: Los que operan o critican las formas de Milei, son los que al final demuestran que ellos son los violentos y en el caso de…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136914600125714720",
+    "created_at": "Sat Dec 26 19:58:37 +0000 2026",
+    "full_text": "RT @velagatillo: https://t.co/kJaLCY42uP",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136914377777246253",
+    "created_at": "Sat Dec 26 19:57:44 +0000 2026",
+    "full_text": "RT @Argenpoirot: Pasamos una Navidad en paz, pensar que hace solo 4 años atrás el pan dulce se vendía en rodajas, o en cuotas y la gente lo…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136911660199637482",
+    "created_at": "Sat Dec 26 19:46:56 +0000 2026",
+    "full_text": "RT @davidhernan04: Milei es libertario y por eso estoy orgulloso de seguirlo.\n\nNunca traicionó sus ideales. Ni antes, ni ahora.\n\nEs liberta…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136911585255837934",
+    "created_at": "Sat Dec 26 19:46:38 +0000 2026",
+    "full_text": "RT @monedadeargy: 🎄 DICIEMBRE MÁS TRANQUILO Y CAPITALISTA EN DÉCADAS\n@elgordodata  https://t.co/uQBv8yhZzB",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136911278056833090",
+    "created_at": "Sat Dec 26 19:45:25 +0000 2026",
+    "full_text": "RT @cxrruptedBoy: ESTE CHAD ENTRA EN UN TOP 5 DE INTELECTUALES",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136911046627467693",
+    "created_at": "Sat Dec 26 19:44:30 +0000 2026",
+    "full_text": "RT @EconomiaMises: “La tarea del empresario consiste en seleccionar de entre la multitud de proyectos tecnológicamente viables aquellos que…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136910639839006974",
+    "created_at": "Sat Dec 26 19:42:53 +0000 2026",
+    "full_text": "RT @TIPITOCLIPS: 📣 Los gobiernos pueden aliviar el bolsillo sin desarmar servicios: por ejemplo, dejar de gastar en pauta y devolver ese di…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136910050664775686",
+    "created_at": "Sat Dec 26 19:40:32 +0000 2026",
+    "full_text": "RT @DiegoMac227: La recesión mas rara del mundo. https://t.co/XNat8zmTPk",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136909838516916382",
+    "created_at": "Sat Dec 26 19:39:42 +0000 2026",
+    "full_text": "RT @fededomin: Así colapsaba la URSS el 25 de diciembre de 1991.\n\nLa URSS cayó, pero el nacionalismo ruso se mantuvo casi intacto. Detrás d…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136909658124091731",
+    "created_at": "Sat Dec 26 19:38:59 +0000 2026",
+    "full_text": "RT @JaimeRinconRD: La izquierda es mala gente, hay que ser muy mala gente para apoyar dictaduras con presos políticos, como las de Cuba, Ve…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136909558681584004",
+    "created_at": "Sat Dec 26 19:38:35 +0000 2026",
+    "full_text": "RT @Tessitess1965: Que bueno Milei 👏👏👏👏👏👏👏👏",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136909358776582206",
+    "created_at": "Sat Dec 26 19:37:47 +0000 2026",
+    "full_text": "RT @MeitzPL: „Tato, czy możemy jeszcze śpiewać kolędy?”\n\nW tym jednym pytaniu zawiera się niestety rzeczywistość współczesnej Europy.\n\nW dr…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136909331211960650",
+    "created_at": "Sat Dec 26 19:37:41 +0000 2026",
+    "full_text": "RT @robertoantone14: El peronismo nació como  un partido fascista !! \nLa tercera poción era el fascismo! La primera El capitalismo  la segu…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136909202597564902",
+    "created_at": "Sat Dec 26 19:37:10 +0000 2026",
+    "full_text": "FENÓMENO BARRIAL",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2136909151129223430",
+    "created_at": "Sat Dec 26 19:36:58 +0000 2026",
+    "full_text": "RT @brivael: Yes.\n\nWest is in danger.\n\nWe must listen to @JMilei and make West great again!",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136909081323470918",
+    "created_at": "Sat Dec 26 19:36:41 +0000 2026",
+    "full_text": "RT @pabloquirno: TMAP 🇦🇷🇦🇷🇦🇷",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136908950876368949",
+    "created_at": "Sat Dec 26 19:36:10 +0000 2026",
+    "full_text": "RT @Leon_AntiCasta_: Podemos hablar de como los econochantas decían que se necesitaban como 20 años para conseguir equilibrio fiscal y @JMi…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136908586324210063",
+    "created_at": "Sat Dec 26 19:34:43 +0000 2026",
+    "full_text": "RT @LLA3DeFebrero: Mientras los políticos de la posición están escondidos y sin propuestas, ocurren estas cosas...",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136908145649721821",
+    "created_at": "Sat Dec 26 19:32:58 +0000 2026",
+    "full_text": "RT @fargosi: Exacto 👏👏👏👏👏 @JMilei  https://t.co/tqv7GtumKD",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136907939378073697",
+    "created_at": "Sat Dec 26 19:32:09 +0000 2026",
+    "full_text": "RT @agarra_pala: 💣 PRESTI TIRÓ UN BOMBAZO Y DESTROZÓ A LOS KUKAS QUE NINGUNEARON A LAS FUERZAS ARMADAS DURANTE AÑOS\n\n💥 \"El militar estuvo S…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136907415958454293",
+    "created_at": "Sat Dec 26 19:30:04 +0000 2026",
+    "full_text": "RT @labatalla26: 🟨⬛️ ÉPICO MILEI. @JMilei VLLC!!",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136906328333271428",
+    "created_at": "Sat Dec 26 19:25:45 +0000 2026",
+    "full_text": "RT @EricLDaugh: Leftists defending Cuba would never move there in a million years.\n\nThat tells you EVERYTHING.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136906278521700357",
+    "created_at": "Sat Dec 26 19:25:33 +0000 2026",
+    "full_text": "RT @MirandaSa_: Friedrich Hayek: “O conceito de justiça social tem sido o Cavalo de Troia com o qual o totalitarismo foi introduzido”",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136906249018949854",
+    "created_at": "Sat Dec 26 19:25:26 +0000 2026",
+    "full_text": "RT @cubanolibre48: El socialismo en #Cuba 🇨🇺 https://t.co/IwU6fUWj03",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136906119041999345",
+    "created_at": "Sat Dec 26 19:24:55 +0000 2026",
+    "full_text": "RT @cvrcek_martin: Před 35 lety Sovětský svaz udělal jedinou dobrou věc za celou svoji existenci. Zanikl.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136905806947987843",
+    "created_at": "Sat Dec 26 19:23:40 +0000 2026",
+    "full_text": "RT @Bernd_Kaiser_BD: Wer im Namen eines verlogenen Pseudoantikolonialismus mit Megafonen friedliche Weihnachtsbesucher einschüchtert, betre…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136905029218922707",
+    "created_at": "Sat Dec 26 19:20:35 +0000 2026",
+    "full_text": "RT @mariaelihuber: Me encanta!!\n@JMilei fenómeno barrial.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136905006611832989",
+    "created_at": "Sat Dec 26 19:20:30 +0000 2026",
+    "full_text": "RT @facufariaok: “El problema no es quién gobierna, sino cuánto poder tiene el gobierno”.\n— Friedrich Hayek.\n\nMilei busca reducir el poder…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136904727569035453",
+    "created_at": "Sat Dec 26 19:19:23 +0000 2026",
+    "full_text": "RT @agarra_pala: 🚨 CON RAZÓN LE LEVANTARON EL PROGRAMA: FLOR DE LA V TIRÓ UNA FAKE NEWS GIGANTE SOBRE LA ENTREVISTA DE ROSEMBLAT - MILEI\n\n👉…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136904668756259030",
+    "created_at": "Sat Dec 26 19:19:09 +0000 2026",
+    "full_text": "RT @GordoDan_: 🔴🥂| VIDA Y FARÁNDULA\n\nAsí se festejaba la llegada de las 12 de la noche en el instituto patria  https://t.co/N7z7WdMJ8u",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136904603442495615",
+    "created_at": "Sat Dec 26 19:18:53 +0000 2026",
+    "full_text": "RT @JoniCordobes: Es imposible ganarle un debate a alguien que sabe lo que quiere, tiene el coraje de hacerlo y la convicción de defender s…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136904567505776731",
+    "created_at": "Sat Dec 26 19:18:45 +0000 2026",
+    "full_text": "RT @agustinromm: Los kukas se comen su propia película de que la mayoría de la gente los banca a ellos y la está pasando mal. Realmente se…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136904503496712600",
+    "created_at": "Sat Dec 26 19:18:30 +0000 2026",
+    "full_text": "RT @PregoneroL: Apareció el tataratataranieto de Adam Smith a explicarle al note ro de crónica la normalización de la economía Argentina. h…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136903999827988695",
+    "created_at": "Sat Dec 26 19:16:29 +0000 2026",
+    "full_text": "EL MEJOR DE LA HISTORIA",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2136903956349563129",
+    "created_at": "Sat Dec 26 19:16:19 +0000 2026",
+    "full_text": "RT @Felii_N: Es el diciembre mas tranquilo de la historia. https://t.co/9KG7uEygyg",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136903664971182550",
+    "created_at": "Sat Dec 26 19:15:10 +0000 2026",
+    "full_text": "RT @isaacrrr7: Es de locos cómo los cubanos publican sin parar lo mucho que detestan el régimen, mientras que los supuestos progresistas de…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136903505365410056",
+    "created_at": "Sat Dec 26 19:14:32 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷 | RÉCORD DE DEPÓSITOS EN DÓLARES EN LA ARGENTINA DE MILEI: SUPERARON LOS 45.000 MILLONES DE DÓLARES Y ALCANZARON S…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136903385064325326",
+    "created_at": "Sat Dec 26 19:14:03 +0000 2026",
+    "full_text": "RT @Libersailor: Veo que hay mucho debate en las redes sobre si el Fascismo es de izquierda o derecha. \nYo la cosa la veo bastante simple:…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136903086698324073",
+    "created_at": "Sat Dec 26 19:12:52 +0000 2026",
+    "full_text": "RT @PesteRana: Defendamos nuestras raíces Judeo cristianas  \nNO se dejen engañar por los ZDM y sus socios islamistas .\nVIVA LA NAVIDAD \nVIV…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136903026195452226",
+    "created_at": "Sat Dec 26 19:12:37 +0000 2026",
+    "full_text": "RT @bzzzsavethebees: HANDS OFF MY CHRISTMAS by \nSACHA ROYTMAN “Let the bells drown out the hate” 🤍🎄 https://t.co/FjDgqG0wOD",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136902923510599989",
+    "created_at": "Sat Dec 26 19:12:13 +0000 2026",
+    "full_text": "RT @MouraF93874359: O presidente da Argentina zuando dos comunistas 👇😂\nParabéns @JMilei 👏🇧🇷🇦🇷 https://t.co/i7YaKvdHk1",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136902864324743460",
+    "created_at": "Sat Dec 26 19:11:59 +0000 2026",
+    "full_text": "RT @istMilei: Come nessuno prima..\nhttps://t.co/8PF120fEHz",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136902721529942391",
+    "created_at": "Sat Dec 26 19:11:25 +0000 2026",
+    "full_text": "RT @DiegoMac227: Definitivamente todos los que traicionan a Milei siempre terminan actuando igual, es como que leen el manual de los resent…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136902494898757717",
+    "created_at": "Sat Dec 26 19:10:31 +0000 2026",
+    "full_text": "RT @lilialemoine: ¿Ven por qué me preocupa que las campanas de las iglesias SIGAN SONANDO?",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136902032829112818",
+    "created_at": "Sat Dec 26 19:08:41 +0000 2026",
+    "full_text": "DESPIERTA OCCIDENTE.",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2136901960645201977",
+    "created_at": "Sat Dec 26 19:08:23 +0000 2026",
+    "full_text": "RT @MeitzPL: “Dad, can we still sing our Christmas carols?”\n\nThe story of contemporary Europe in a single question.\n\nThis Christmas, I’d li…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136880757641515158",
+    "created_at": "Sat Dec 26 17:44:08 +0000 2026",
+    "full_text": "RT @LoboArgy: @PabloJ_LopezOK Siguen llorando retorciendo los datos. \nDe esas 32k empresas, 25k eran de 1 solo empleado, o sea, eran empres…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136880006118719894",
+    "created_at": "Sat Dec 26 17:41:09 +0000 2026",
+    "full_text": "MASTERCLASS EXTRAORDINARIA",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2136879934823973281",
+    "created_at": "Sat Dec 26 17:40:52 +0000 2026",
+    "full_text": "RT @AgustinLaje: Ser de izquierdas significa tener una vocación inquebrantable por la desdicha; una inclinación casi metafísica por la infe…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136877298578079895",
+    "created_at": "Sat Dec 26 17:30:23 +0000 2026",
+    "full_text": "RT @pabloquirno: TMAP 🇦🇷🇦🇷🇦🇷",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136877275819753960",
+    "created_at": "Sat Dec 26 17:30:18 +0000 2026",
+    "full_text": "RT @GordoDan_: Hoy comienza mi apoyo incondicional a Valu Cervantes, a Enzo Fernández y a toda su familia frente a estos psicópatas de mier…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136872623145357673",
+    "created_at": "Sat Dec 26 17:11:49 +0000 2026",
+    "full_text": "RT @slcaputo: TMAP",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136872608700268567",
+    "created_at": "Sat Dec 26 17:11:45 +0000 2026",
+    "full_text": "RT @Santiago_Oria: PERIODISTAS HIJOS DE PUTA. HACEN ESTA MIERDA DE INSTALAR MENTIRAS DE MANERA MASIVA EN MUCHOS MEDIOS Y DAÑAN A BUENAS PER…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136872546540605604",
+    "created_at": "Sat Dec 26 17:11:30 +0000 2026",
+    "full_text": "RT @lilialemoine: No creo que @SoyFeudaleM  acepte. Como toda zurda se va a cagar encima y va a decir \"ay ñiiioooo es un macho agdesiiiivoo…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136867713012084915",
+    "created_at": "Sat Dec 26 16:52:18 +0000 2026",
+    "full_text": "RT @agarra_pala: 🦁 AUTOPISTAS TOTALMENTE LLENAS DE GENTE: LA IMAGEN QUE LOS KUKAS NO QUIEREN VER Y NIEGAN\n\n👉 La gente se está yendo de vaca…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2136867672885272843",
+    "created_at": "Sat Dec 26 16:52:08 +0000 2026",
+    "full_text": "RT @agarra_pala: 💣 SANTIAGO MARATEA SE LA PUDRIÓ A LOS KUKAS Y DESTROZÓ EL RELATO KUKA POR EL GARRAHAN\n\n💥 \"Queda demostrada la VIOLENCIA QU…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
     "id": "2136866068597526745",
     "created_at": "Sat Dec 26 16:45:46 +0000 2026",
     "full_text": ".@AgustinLaje dudo que la persona en cuestión tenga el coraje de poner bajo la lupa la discrepancia entre lo que se cree que es y lo que realmente es.\nEs kuka, vive de relatos y percepción.\nSería un evento hermoso...!!!\nVLLC!",
