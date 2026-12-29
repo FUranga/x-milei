@@ -1,5 +1,523 @@
 [
   {
+    "id": "2137965022126989324",
+    "created_at": "Tue Dec 29 17:32:37 +0000 2026",
+    "full_text": "RT @jorge_r_m_: Con esto de Cuba y lo de Venezuela, quedó claro que la izquierda no defiende al pueblo, defiende a los gobiernos, y a los p…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137964044703158406",
+    "created_at": "Tue Dec 29 17:28:44 +0000 2026",
+    "full_text": "RT @1dolar1austral: Lo de Milei es magistral. Digno de premio Nobel https://t.co/cleC9daEJy",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137961038930641329",
+    "created_at": "Tue Dec 29 17:16:47 +0000 2026",
+    "full_text": "RT @brunocortinaia: A los kukas les pedían planes. A Milei le piden trabajo. Y el oficio te lo enseña la empresa que después necesita gente…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137960884584517980",
+    "created_at": "Tue Dec 29 17:16:10 +0000 2026",
+    "full_text": "RT @elgordodata: Te lo contamos en este video. Y hoy salió en el Boletín Oficial: un año más sin pauta. @JMilei la frenó hasta fines de 202…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137960663578288268",
+    "created_at": "Tue Dec 29 17:15:18 +0000 2026",
+    "full_text": "Mirá quienes son los que están a favor de la dictadura en Cuba...\nNo más palabras. \nVIVA CUBA LIBRE...!!!\nVIVA LA LIBERTAD CARAJO...!!!\nCIAO!",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2137960078560874670",
+    "created_at": "Tue Dec 29 17:12:58 +0000 2026",
+    "full_text": "RT @dariogallo: Las tropas cubanas reciben motivación con este video que se hizo en Argentina. Epico. https://t.co/zuHJI4Jtr8",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137957738604814485",
+    "created_at": "Tue Dec 29 17:03:40 +0000 2026",
+    "full_text": "RT @Turios: Cada sesión, cada debate y cada votación fueron parte de un año de intenso trabajo legislativo.\n\nDurante 2026, desde @LLA_Diput…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137956322351968380",
+    "created_at": "Tue Dec 29 16:58:03 +0000 2026",
+    "full_text": "RT @SPettovelloOK: .@JMilei https://t.co/JkhEeSGHmn",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137956059738144889",
+    "created_at": "Tue Dec 29 16:57:00 +0000 2026",
+    "full_text": "RT @guarangol: Laje apuntó contra Cristina Kirchner y Kicillof por su postura sobre Cuba: \"La dictadura cubana secuestra, tortura, mata, em…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137955816917393723",
+    "created_at": "Tue Dec 29 16:56:02 +0000 2026",
+    "full_text": "RT @HoracioMarin_ok: Me compartieron este video que resume algunos de los momentos más importantes de nuestro año y quería que ustedes tamb…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137955215923921361",
+    "created_at": "Tue Dec 29 16:53:39 +0000 2026",
+    "full_text": "RT @amos_burke: Tener huevos. Todo el sistema político sabe que en un año electoral hay que “ aceitar la máquina”. Sin embargo, dejar de al…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137955044964041201",
+    "created_at": "Tue Dec 29 16:52:58 +0000 2026",
+    "full_text": "RT @pbarbieri: Realmente increíble las contorsiones semánticas que tienen que hacer algunos para pretender que Cuba no es una dictadura que…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137954109227438435",
+    "created_at": "Tue Dec 29 16:49:15 +0000 2026",
+    "full_text": "RT @KamikazeMilei: Milei reivindicó el nuevo paradigma de seguridad: \"El orden público es sagrado\". Y ratificó su respaldo a las fuerzas: \"…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137954065086599255",
+    "created_at": "Tue Dec 29 16:49:05 +0000 2026",
+    "full_text": "RT @juanfloreschaar: Un cubano agradeciendo a Trump y a Milei por pelear por la libertad de la isla. Después de décadas de dictadura, hay g…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137953586537513252",
+    "created_at": "Tue Dec 29 16:47:10 +0000 2026",
+    "full_text": "RT @antoninidejimen: https://t.co/708Ab8BpMK",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137953324762595442",
+    "created_at": "Tue Dec 29 16:46:08 +0000 2026",
+    "full_text": "RT @ColorApril: 🇺🇸 🇨🇺 This track hits hard. Storytelling Cuba's revolution…its  legacy, and exile. Wanting to be free at home rather than h…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137952915339771949",
+    "created_at": "Tue Dec 29 16:44:30 +0000 2026",
+    "full_text": "RT @JMILEI_NOTICIAS: 👉🏻 ¡Se les cortó la pauta, medios pauteros! @JMilei la volvió a suspender hasta fines de 2027.\n🔥 Toda la vida le chupa…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137952656777707879",
+    "created_at": "Tue Dec 29 16:43:29 +0000 2026",
+    "full_text": "RT @varelacorina1: \"El ejemplo que está dando el presidente @JMilei con Argentina será un modelo útil para el resto del mundo.\"\n\n一 Elon Mus…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137952588871958973",
+    "created_at": "Tue Dec 29 16:43:13 +0000 2026",
+    "full_text": "RT @agarra_pala: EXPLOTA EL TURISMO: UN MILLÓN DE PERSONAS SE PREPARAN PARA VIAJAR ENTRE LAS FIESTAS Y LAS VACACIONES DE VERANO.\n@JMilei ht…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137952554377982070",
+    "created_at": "Tue Dec 29 16:43:04 +0000 2026",
+    "full_text": "RT @mila_manfredi: Milei 2027",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137942181247664347",
+    "created_at": "Tue Dec 29 16:01:51 +0000 2026",
+    "full_text": "RT @dariogallo: Mirá si mandan a Nelson Castro a Cuba. La va encontrar más sucia que a Chiclayo, pero no va a poder decirlo.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137939210623492351",
+    "created_at": "Tue Dec 29 15:50:03 +0000 2026",
+    "full_text": "RT @LRadolovichh: Mienten y mienten queriendo instalar que @JMilei no ayuda a la gente en el norte, sin embargo desde mayo está activo un p…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137938893936668672",
+    "created_at": "Tue Dec 29 15:48:47 +0000 2026",
+    "full_text": "RT @flandivar: Qué genial. Los tipos que financiaron, entrenaron y dieron logística al ERP y a los Montoneros en Argentina, a los Tupamaros…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137938701481124085",
+    "created_at": "Tue Dec 29 15:48:02 +0000 2026",
+    "full_text": "RT @BirmajerOk: Alcanza con leer Persona Non Grata, de Jorge Edwards, para confirmar que en los 70 la dictadura castrista también contribuy…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137927446997471561",
+    "created_at": "Tue Dec 29 15:03:18 +0000 2026",
+    "full_text": "RT @PatoBullrich: El diciembre más tranquilo en mucho tiempo.\n\nHace tres años, junto al Presidente @JMilei, tomamos una decisión: el orden…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137927330567692408",
+    "created_at": "Tue Dec 29 15:02:51 +0000 2026",
+    "full_text": "RT @AdrianRavier: Nuestras Fuerzas Armadas al servicio de los argentinos 🇦🇷",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137927247176589498",
+    "created_at": "Tue Dec 29 15:02:31 +0000 2026",
+    "full_text": "RT @AlanWentin21322: A LOS ZURDOS NI UN CENTÍMETRO\n\n@JMilei 👊 https://t.co/5ZG3JVSgWB",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137927172262183222",
+    "created_at": "Tue Dec 29 15:02:13 +0000 2026",
+    "full_text": "RT @ElPelucaMilei: Los medios seguirán sin pauta oficial este 2027. https://t.co/iwbnYIX7tV",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137925739236164073",
+    "created_at": "Tue Dec 29 14:56:31 +0000 2026",
+    "full_text": "RT @mileibarrial: Avanza el liberalismo en todo el mundo",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137925722953916446",
+    "created_at": "Tue Dec 29 14:56:27 +0000 2026",
+    "full_text": "RT @SantilanJuli223: Comparto mi columna de hoy en @infobae \n\nBalance de Relaciones Exteriores: 56 órdenes del día y acuerdos comerciales e…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137911083826393102",
+    "created_at": "Tue Dec 29 13:58:17 +0000 2026",
+    "full_text": "RT @libre_objecion: 🇺🇸🇨🇺🤣| ¡EL CHISTE DEL AÑO! No apto para zurdos que anden llorando por el bombardeo ordenado por Trump a la dictadura de…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137909660493423073",
+    "created_at": "Tue Dec 29 13:52:38 +0000 2026",
+    "full_text": "RT @mileibarrial: Escribe el @washingtonpost \n\n\"La Argentina bajo el gobierno de Javier Milei ha sido uno de los socios más confiables de W…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137907563618255288",
+    "created_at": "Tue Dec 29 13:44:18 +0000 2026",
+    "full_text": "RT @jorge_r_m_: Increíble como Milei logra que sus opositores y gente que antes compartía su rumbo se auto destruya. \nTodos pierden el cent…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137907466041975142",
+    "created_at": "Tue Dec 29 13:43:54 +0000 2026",
+    "full_text": "RT @LeonLibertari0: https://t.co/rLByOY3Znh",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137907445489979603",
+    "created_at": "Tue Dec 29 13:43:50 +0000 2026",
+    "full_text": "RT @AleMonteoliva: OTRO NARCO QUE SACAMOS DE ARGENTINA\n\nAsí expulsó Migraciones a Edwing Lener García Jara, \"Bolongo\". \n\nEste narco peruano…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137906717279031412",
+    "created_at": "Tue Dec 29 13:40:56 +0000 2026",
+    "full_text": "RT @RadicallyRight_: This one is something truly special. ❤️ https://t.co/mHlnHp0RPB",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137906684710297896",
+    "created_at": "Tue Dec 29 13:40:48 +0000 2026",
+    "full_text": "RT @InMilei: 🇦🇷 Milei's government just extended the suspension of paid government advertising until December 31, 2027. \nThe restriction be…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137906365066616841",
+    "created_at": "Tue Dec 29 13:39:32 +0000 2026",
+    "full_text": "RT @agusantonetti: Hoy se cayeron muchas caretas en la política internacional.\n\nRecuerden todos aquellos que no se pronunciaron a favor de…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137906301707383173",
+    "created_at": "Tue Dec 29 13:39:17 +0000 2026",
+    "full_text": "RT @monedadeargy: ▶️ LOS ZURDOS DESTRUIDOS CON DIBUJITOS\n¿Entenderán? https://t.co/3jj0FFnHPf",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137906268647956550",
+    "created_at": "Tue Dec 29 13:39:09 +0000 2026",
+    "full_text": "RT @mariaelihuber: ¡SE VIENE EL LLANTO NACIONAL DE LOS PAUTEROS! 😂\n\nPrepárense para escuchar a los mismos de siempre hablar de \"ataques a l…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137906115769663946",
+    "created_at": "Tue Dec 29 13:38:33 +0000 2026",
+    "full_text": "RT @laderechadiario: 🚨🇦🇷 | LO LLORAN LOS ENSOBRADOS: El presidente Javier Milei prorrogó la suspensión de la pauta oficial hasta el 31 de d…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137906062988636403",
+    "created_at": "Tue Dec 29 13:38:20 +0000 2026",
+    "full_text": "RT @AXELKAISER: Hoy en El Mercurio: https://t.co/ievep4SFce",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137905880611852435",
+    "created_at": "Tue Dec 29 13:37:36 +0000 2026",
+    "full_text": "RT @AdrianRavier: AL QUE CUMPLE, EL ESTADO LO DEJA TRABAJAR.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137905808230715432",
+    "created_at": "Tue Dec 29 13:37:19 +0000 2026",
+    "full_text": "RT @MinSeguridad_Ar: NARCO EXPULSADO\n\nEchamos del país a Edwing Lener García Jara, alias \"Bolongo\", un peligroso narcotraficante peruano.…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137905672310169764",
+    "created_at": "Tue Dec 29 13:36:47 +0000 2026",
+    "full_text": "RT @rossiagustin_: Milei es el único presidente argentino que a lo largo de su mandanto, el valor de su palabra fue creciendo. EL ÚNICO",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137905527422120123",
+    "created_at": "Tue Dec 29 13:36:12 +0000 2026",
+    "full_text": "RT @mileibarrial: Escriben desde Francia",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137905506467360983",
+    "created_at": "Tue Dec 29 13:36:07 +0000 2026",
+    "full_text": "RT @juanfloreschaar: ¡Maravilloso!",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137905473818865715",
+    "created_at": "Tue Dec 29 13:35:59 +0000 2026",
+    "full_text": "RT @DiegoMac227: Mal día para los medios de comunicación, cero pesos de pauta hasta diciembre de 2027, un excelente ejemplo que deberia seg…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137905456454496557",
+    "created_at": "Tue Dec 29 13:35:55 +0000 2026",
+    "full_text": "RT @javierlanari: Se congeló el sueldo desde que asumió. Renunció a su jubilación de privilegio. No se toma vacaciones. Trabaja sábados, do…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137886876702793838",
+    "created_at": "Tue Dec 29 12:22:06 +0000 2026",
+    "full_text": "RT @JoeyMannarino: There has never been a better-timed meme than Milei mocking leftist tears to their faces right before the invasion of Cu…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137886408903713073",
+    "created_at": "Tue Dec 29 12:20:14 +0000 2026",
+    "full_text": "RT @QuotesforGoal: \"Nunca entenderás a las burocracias hasta que entiendas que para los burócratas el procedimiento lo es todo y los result…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137886169501180055",
+    "created_at": "Tue Dec 29 12:19:17 +0000 2026",
+    "full_text": "RT @jackvlloyd: Love to see the love for Javier Milei!",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137886141302948337",
+    "created_at": "Tue Dec 29 12:19:10 +0000 2026",
+    "full_text": "RT @catturd2: This is fantastic. And from someone who understands this all too well.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137886106070757846",
+    "created_at": "Tue Dec 29 12:19:02 +0000 2026",
+    "full_text": "RT @mileibarrial: Escriben desde Japón",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137886012634279975",
+    "created_at": "Tue Dec 29 12:18:40 +0000 2026",
+    "full_text": "RT @agustin_pistone: Una de las frases más representativas de la primera gestión del presidente Milei en Argentina. Sacar al país del olvid…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137885949648368004",
+    "created_at": "Tue Dec 29 12:18:25 +0000 2026",
+    "full_text": "RT @jmilei_english: I said it in March and I stand by it. Cuba will be free.\n\n​LONG LIVE FREEDOM, DAMN IT...!!! https://t.co/J7IeW7vahe",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137885800557674728",
+    "created_at": "Tue Dec 29 12:17:49 +0000 2026",
+    "full_text": "RT @AmX_ZaxTr: \"The example President @JMilei is setting with Argentina will be a helpful model for the rest of the world.\" \n\n一 Elon Musk h…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137885747050848478",
+    "created_at": "Tue Dec 29 12:17:36 +0000 2026",
+    "full_text": "RT @VidMlakar: Thomas Sowell: “Socialism in general has a record of failure so blatant that only an intellectual could ignore or evade it.”…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137882101047337079",
+    "created_at": "Tue Dec 29 12:03:07 +0000 2026",
+    "full_text": "Hola a TODOS...!!! https://t.co/Zvw9B8vdw6",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2137880859109638384",
+    "created_at": "Tue Dec 29 11:58:11 +0000 2026",
+    "full_text": "RT @badboujeebabee: Argentina supports freedom for the Cuban people.\n\nLibertad para Cuba!!!",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137880760883335429",
+    "created_at": "Tue Dec 29 11:57:47 +0000 2026",
+    "full_text": "RT @fedesturze: Es la idea! VLLC!",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137880602409931021",
+    "created_at": "Tue Dec 29 11:57:10 +0000 2026",
+    "full_text": "RT @HistoryDailyyy: \"Socialism needs propaganda because reality always ends up contradicting it\" \n\n   * Alexander Solzhenitsyn https://t.co…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137879710897987913",
+    "created_at": "Tue Dec 29 11:53:37 +0000 2026",
+    "full_text": "RT @LaLolita62: https://t.co/H4B6QKuCZt",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137879209682837924",
+    "created_at": "Tue Dec 29 11:51:38 +0000 2026",
+    "full_text": "RT @agarra_pala: 💣 👏 | IMPECABLE: NACHO BONGIOVANNI DEJÓ PINTADOS A LOS ORGANISMOS INTERNACIONALES Y SENTENCIÓ QUE LA LIBERTAD ES LA ÚNICA…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137878730173301117",
+    "created_at": "Tue Dec 29 11:49:43 +0000 2026",
+    "full_text": "RT @YehudaMeitav: It's about bloody time to free the world from Palestine!\nHappy 2027, everyone!\nFREE THE WORLD FROM PALESTINE\nLyrics, musi…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137878158426751193",
+    "created_at": "Tue Dec 29 11:47:27 +0000 2026",
+    "full_text": "RT @fargosi: El Congreso más trabajador de la historia.\n\nY lo principal: no para regularte y quitarte libertades, sino al revés: para devol…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137878132312998361",
+    "created_at": "Tue Dec 29 11:47:21 +0000 2026",
+    "full_text": "LA CULPA ES DE MILEI...",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2137878051190890866",
+    "created_at": "Tue Dec 29 11:47:01 +0000 2026",
+    "full_text": "RT @TraductorTeAma: 🇦🇷✅️Buenos días a todos, Javier Milei acaba de suspender la pauta oficial para los medios por un año más hasta el 31 de…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137877977274691731",
+    "created_at": "Tue Dec 29 11:46:44 +0000 2026",
+    "full_text": "RT @hotahotasa45082: There's no need to argue with leftists. Just reply with a GIF of President Milei. This is the right answer.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137877904180527588",
+    "created_at": "Tue Dec 29 11:46:26 +0000 2026",
+    "full_text": "EXCELENTE ANALOGÍA",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2137877844923449379",
+    "created_at": "Tue Dec 29 11:46:12 +0000 2026",
+    "full_text": "RT @sergiou01329861: . @AXELKAISER: \"Sobre la liberación de Cuba, la izquierda dice: »los cubanos deben resolver sus propios problemas«, es…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137866700309574120",
+    "created_at": "Tue Dec 29 11:01:55 +0000 2026",
+    "full_text": "RT @hotahotasa45082: まさにその通りだと思う\n共産主義は失敗したんだ",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137864913695719684",
+    "created_at": "Tue Dec 29 10:54:49 +0000 2026",
+    "full_text": "RT @taolovesJESUS: ❤️Javier Milei❤️",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2137864579887865966",
+    "created_at": "Tue Dec 29 10:53:30 +0000 2026",
+    "full_text": "RT @chucho_cuerero: ¡No te lo puedes perder!\n\nDel mismo de: \"No te metas con mi navidad\".\n\n¡Ay, ay, ay Cuba mía!\n¡Ay, ay, ay libertad!\n¡Cub…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
     "id": "2137745400035766310",
     "created_at": "Tue Dec 29 02:59:55 +0000 2026",
     "full_text": "RT @kaniinakkan: LONG LIVE FREEDOM, DAMN IT...!!!",
