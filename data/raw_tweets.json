@@ -1,5 +1,327 @@
 [
   {
+    "id": "2138704528371314956",
+    "created_at": "Thu Dec 31 18:31:09 +0000 2026",
+    "full_text": "RT @Felii_N: No estábamos en 2001?",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138704501972365337",
+    "created_at": "Thu Dec 31 18:31:03 +0000 2026",
+    "full_text": "RT @lilialemoine: Necesito el largometraje.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138704474185036044",
+    "created_at": "Thu Dec 31 18:30:56 +0000 2026",
+    "full_text": "RT @lilialemoine: Gracias @JMilei por ponernos del lado correcto de la Historia.\n\nVer hoy que tu defensa de la Libertad sigue más firme que…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138681861106798667",
+    "created_at": "Thu Dec 31 17:01:05 +0000 2026",
+    "full_text": "RT @AndreaFreguia: Y cambió la historia…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138681834712035412",
+    "created_at": "Thu Dec 31 17:00:58 +0000 2026",
+    "full_text": "RT @LibertariansUK: https://t.co/rGGBhetfMP",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138681768802693612",
+    "created_at": "Thu Dec 31 17:00:43 +0000 2026",
+    "full_text": "RT @elonmusk: @SERobinsonJr The NY Times trades in half-truths and outright lies. In 2013, they published a completely fabricated story abo…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138681728596111426",
+    "created_at": "Thu Dec 31 17:00:33 +0000 2026",
+    "full_text": "RT @Jpjaimepadilla1: Datos sobre Lali Deposito https://t.co/jFTu63fHXB",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138681137409003891",
+    "created_at": "Thu Dec 31 16:58:12 +0000 2026",
+    "full_text": "RT @IsraeliPM: Prime Minister Gadi Eisenkot spoke today with the President of Argentina, Javier Milei @JMilei, and expressed his appreciati…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138669220279763232",
+    "created_at": "Thu Dec 31 16:10:51 +0000 2026",
+    "full_text": "MAGA!",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2138669176776425907",
+    "created_at": "Thu Dec 31 16:10:40 +0000 2026",
+    "full_text": "RT @SPettovelloOK: Resumen de lo que hicimos.\n@JMilei https://t.co/3rzV9rz6pV",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138668111934996608",
+    "created_at": "Thu Dec 31 16:06:27 +0000 2026",
+    "full_text": "FENÓMENO BARRIAL",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2138668082318987519",
+    "created_at": "Thu Dec 31 16:06:20 +0000 2026",
+    "full_text": "RT @La_GargouilleFR: Trump, Milei &amp; Bukele - Make History Great Again https://t.co/wc6vg1m1we",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138667992913256519",
+    "created_at": "Thu Dec 31 16:05:58 +0000 2026",
+    "full_text": "RT @Santiago_Oria: ES GENIAL.\n\n@JMilei termina el año como una figura mundial instaladísima como nunca antes.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138666795439477159",
+    "created_at": "Thu Dec 31 16:01:13 +0000 2026",
+    "full_text": "RT @jackvlloyd: Javier Milei knows that Socialism  is the politics of the lazy and the entitled.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138666760551198977",
+    "created_at": "Thu Dec 31 16:01:04 +0000 2026",
+    "full_text": "RT @DiegoMac227: Los Kichneristas:\n\nCon este gobierno no se puede vivir mas, ojala se vaya pronto Milei.\n\nPeriodista: te vas a vacaciones?…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138663044037103861",
+    "created_at": "Thu Dec 31 15:46:18 +0000 2026",
+    "full_text": "RT @DiegoMac227: Asi se doma a un mentiroso que destruyó a toda una provincia.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138648809710178750",
+    "created_at": "Thu Dec 31 14:49:45 +0000 2026",
+    "full_text": "RT @FedexSTi: Entrevista a la CFO de Chevron en Bloomberg:\n\n“What country excites you the most in Latin America?”\n\n“Argentina, definitely.…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138648530235335009",
+    "created_at": "Thu Dec 31 14:48:38 +0000 2026",
+    "full_text": "RT @VLLCLibertario: VERDADERO ✅ https://t.co/DusWHKyu2d",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138647270119584243",
+    "created_at": "Thu Dec 31 14:43:37 +0000 2026",
+    "full_text": "RT @SaveUSAKitty: Love this! 😭😭😂😂 https://t.co/XN0fuLVaKS",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138645877556166721",
+    "created_at": "Thu Dec 31 14:38:05 +0000 2026",
+    "full_text": "RT @javierlanari: Decían que Milei no tenía experiencia. Que no entendía la \"alta política\". Que no iba a poder gobernar sin diputados y se…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138645784174194886",
+    "created_at": "Thu Dec 31 14:37:43 +0000 2026",
+    "full_text": "RT @axelwahnish: 🇦🇷 🤝 🇮🇱",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138636277519974448",
+    "created_at": "Thu Dec 31 13:59:57 +0000 2026",
+    "full_text": "RT @ViejoLibertario: JAQUE MATE AL SOCIALISMO. https://t.co/OMSEkIwuIZ",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138635866197176494",
+    "created_at": "Thu Dec 31 13:58:19 +0000 2026",
+    "full_text": "RT @Jesusislove555: Freedom! I don’t know who made this video but great job! https://t.co/o7C00zU8nC",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138635450738676002",
+    "created_at": "Thu Dec 31 13:56:40 +0000 2026",
+    "full_text": "RT @gringuito39: Les guste o no, el Presidente Milei es un referente Mundial para muchísimas personas en todo el mundo. Hoy son el faro de…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138634758577856916",
+    "created_at": "Thu Dec 31 13:53:55 +0000 2026",
+    "full_text": "RT @pampaqq: Cuba: La grandísima mayoría de los argentinos apoyamos decididamente al presidente @JMilei, solo un grupo minúsculos de inepto…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138633797360865395",
+    "created_at": "Thu Dec 31 13:50:05 +0000 2026",
+    "full_text": "RT @E_FLEISCHMAN: Facilito como para “prosores” y demás fauna siniestra.\n\nVéanlo y apréndanlo asnos. https://t.co/OkIgg98Ccz",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138629122502918430",
+    "created_at": "Thu Dec 31 13:31:31 +0000 2026",
+    "full_text": "RT @A24COM: 🔴 MARDEL: 90% DE OCUPACIÓN\n\n👉 Seguí en #ElNoticieroDeA24\n📺 https://t.co/HpX9SnViGy https://t.co/PYk8nknQnz",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138628960858644924",
+    "created_at": "Thu Dec 31 13:30:52 +0000 2026",
+    "full_text": "RT @SachaRoytman: 60 million views in one month. Thank you. ❤️\n\nIf even one of our songs made you say, “Finally, someone said it,” please g…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138628894701801719",
+    "created_at": "Thu Dec 31 13:30:36 +0000 2026",
+    "full_text": "RT @Santiago_Oria: ¡Los cubanos felices con este sistema! ¡Lo cuenta @_LauraDiMarco que visitó la isla varias veces!",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138628787608686722",
+    "created_at": "Thu Dec 31 13:30:11 +0000 2026",
+    "full_text": "RT @juanfloreschaar: Un post de dos renglones y se equivocó en el día, el mes, la ciudad y el estado. Después de 20 años de hegemonía famil…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138628444032290879",
+    "created_at": "Thu Dec 31 13:28:49 +0000 2026",
+    "full_text": "RT @antoninidejimen: A Cuba han llegado los reyes magos (Melchor, Gaspar, Baltazar y @realDonaldTrump ) a traer LIBERTAD https://t.co/iQfnW…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138628317125153121",
+    "created_at": "Thu Dec 31 13:28:19 +0000 2026",
+    "full_text": "RT @brivael: International socialism meme https://t.co/IUvnhbilBk",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138628284980093161",
+    "created_at": "Thu Dec 31 13:28:11 +0000 2026",
+    "full_text": "RT @ElGladiadorLLA: Don’t believe me, just watch 🎵🎵 https://t.co/2Oo7951bzz",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138628253942260085",
+    "created_at": "Thu Dec 31 13:28:04 +0000 2026",
+    "full_text": "RT @dariogallo: De todos los grandes medios, el que más me gusta y que podría reinvertarse en la nueva era de la IA es La Nación. Conserva…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138628088934056201",
+    "created_at": "Thu Dec 31 13:27:24 +0000 2026",
+    "full_text": "RT @tonyaracre: Muy sabio ahora y siempre el Papa Juan Pablo II ❤️\n\nSobre todo porque él sabía muy bien de lo que hablaba. https://t.co/T8H…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138627941395210652",
+    "created_at": "Thu Dec 31 13:26:49 +0000 2026",
+    "full_text": "RT @FACTMATTER2024: Good night my fellow #American1st Patriots 🇺🇸 https://t.co/HgMDnmcFaI",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138627894490317052",
+    "created_at": "Thu Dec 31 13:26:38 +0000 2026",
+    "full_text": "RT @ROMEOLEMUSNews: 🤣👍🏽 https://t.co/fDEzHpZ7Wc",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138627353773297737",
+    "created_at": "Thu Dec 31 13:24:29 +0000 2026",
+    "full_text": "RT @javierlanari: Ningún Presidente hizo tanto por la causa Malvinas como Milei. Se lograron avances que no se habían visto en 43 años. Ya…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138627315231866941",
+    "created_at": "Thu Dec 31 13:24:20 +0000 2026",
+    "full_text": "RT @LaBrownAR: 😆💯 https://t.co/i1AQIfSmWs",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138626583288033488",
+    "created_at": "Thu Dec 31 13:21:25 +0000 2026",
+    "full_text": "RT @nadiajmarquez: Aplausos a mi Presidente @JMilei",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138626151450914903",
+    "created_at": "Thu Dec 31 13:19:42 +0000 2026",
+    "full_text": "RT @TomasSanchezAR: ORGULLO NACIONAL",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138625966943412280",
+    "created_at": "Thu Dec 31 13:18:58 +0000 2026",
+    "full_text": "RT @TRobinsonNewEra: Legacy media is dying in real time and they're going out kicking and screaming at those laughing about it.\n\nNobody tak…",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138625628395966787",
+    "created_at": "Thu Dec 31 13:17:38 +0000 2026",
+    "full_text": "DEMOLEDOR Y CIERTO",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
+    "id": "2138625581386211715",
+    "created_at": "Thu Dec 31 13:17:27 +0000 2026",
+    "full_text": "RT @jackvlloyd: Socialism is a movement for the class of people who don't want to work.",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138622825095156064",
+    "created_at": "Thu Dec 31 13:06:29 +0000 2026",
+    "full_text": "RT @AleMonteoliva: PROMESA CUMPLIDA. ASÍ CERRAMOS DEVOTO\n\nBUEN FIN DE AÑO. https://t.co/Nhn561FNjy",
+    "is_repost": true,
+    "type": "Repost"
+  },
+  {
+    "id": "2138620153256350205",
+    "created_at": "Thu Dec 31 12:55:52 +0000 2026",
+    "full_text": "Mantuve una excelente conversación con el primer ministro de Israel, Gadi Eisenkot (@gadi_eisenkot), a quien felicité por su reciente designación.\n\nDialogamos sobre la profundización de nuestra alianza estratégica y nuestro compromiso común en la lucha contra el terrorismo y el",
+    "is_repost": false,
+    "type": "Post"
+  },
+  {
     "id": "2138471263253168367",
     "created_at": "Thu Dec 31 03:04:14 +0000 2026",
     "full_text": "RT @Belu_belhh: La foto que hace llorar a todos los zurdos. https://t.co/BfSq8mxcEX",
